@@ -1,5 +1,5 @@
-/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-4.js */
-window.HLASF="hlas-data-4.js";
+/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-5.js */
+window.HLASF="hlas-data-5.js";
 window.HLAS={
 "Nájdi červenú farbu":[0, 8520],
 "Natri auto na červeno":[8520, 8040],
@@ -857,8 +857,33 @@ window.HLAS={
 "en:panda":[5075760, 3600],
 "en:koala":[5079360, 3240],
 "Vyber si obrázok!":[5082600, 7080],
-"z-bad":[5089680, 2880],
-"z-end":[5092560, 3960],
-"z-good":[5096520, 3480],
-"z-tick":[5100000, 2400]
+"Písmeno A.":[5089680, 4800],
+"Písmeno E.":[5094480, 5520],
+"Písmeno H.":[5100000, 5280],
+"Písmeno I.":[5105280, 5280],
+"Písmeno L.":[5110560, 6240],
+"Písmeno M.":[5116800, 6000],
+"Písmeno N.":[5122800, 5280],
+"Písmeno O.":[5128080, 5040],
+"Písmeno P.":[5133120, 6120],
+"Písmeno S.":[5139240, 5280],
+"Písmeno T.":[5144520, 6360],
+"Písmeno U.":[5150880, 5160],
+"Písmeno V.":[5156040, 4560],
+"Kruh.":[5160600, 4440],
+"Štvorec.":[5165040, 4560],
+"Trojuholník.":[5169600, 5760],
+"Srdce.":[5175360, 3600],
+"Domček.":[5178960, 4680],
+"Čo budeme obťahovať?":[5183640, 7440],
+"Prejdi prstom po ceste!":[5191080, 7920],
+"Akí rýchli budú súperi?":[5199000, 7080],
+"Pripraviť sa, pozor, štart!":[5206080, 10080],
+"Vyhral si preteky!":[5216160, 6960],
+"Skončil si druhý!":[5223120, 7200],
+"Skončil si tretí!":[5230320, 7200],
+"z-bad":[5237520, 2880],
+"z-end":[5240400, 3960],
+"z-good":[5244360, 3480],
+"z-tick":[5247840, 2400]
 };
