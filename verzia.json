@@ -1,4 +1,4 @@
 {
-  "verzia": 5,
-  "subory": ["./", "index.html", "hlas.js", "hlas-data-3.js", "slova.js", "pismo.css", "manifest.webmanifest", "ikony/ikona-192.png", "ikony/ikona-512.png"]
+  "verzia": 6,
+  "subory": ["./", "index.html", "hlas.js", "hlas-data-4.js", "slova.js", "pismo.css", "manifest.webmanifest", "ikony/ikona-192.png", "ikony/ikona-512.png"]
 }

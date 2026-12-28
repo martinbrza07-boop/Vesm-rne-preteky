@@ -21,17 +21,18 @@ Najjednoduchšie to ide na počítači.
 
 ## Čo v nej je
 
-**Autíčka (16 hier)**
+**Autíčka (18 hier)**
 
-- Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, omaľovánka, semafor
+- Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, omaľovánky, semafor
+- Zvieratká: ako sa volá, nájdi zviera
 - Čísla: počítanie áut, praskanie balónov
 - Hľadanie a skladanie: parkovanie, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
 
-**Raketa (16 hier)**
+**Raketa (17 hier)**
 
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
-- Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (127 slovíčok a vetičiek)
-- Hlavolamy: bludisko, zapamätaj si, hodiny, vesmírny kvíz
+- Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
+- Hlavolamy: bludisko, zapamätaj si, hodiny, vesmírny kvíz, omaľovánky
 
 **Spolu:** pexeso pre dvoch.
 
@@ -43,7 +44,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-3.js`: samotné nahrávky
+- `hlas-data-4.js`: samotné nahrávky
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
