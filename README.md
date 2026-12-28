@@ -9,7 +9,7 @@ Slovenské učiace hry pre dve deti: **autíčka** (asi 4 roky) a **raketa** (as
 - **Android (Chrome):** otvor odkaz, ťukni na ⋮, potom **Pridať na plochu** a **Inštalovať**.
 - **iPhone (Safari):** tlačidlo zdieľania a **Pridať na plochu**.
 
-Po prvom otvorení funguje aj bez internetu a sama sa aktualizuje.
+Po prvom otvorení funguje aj bez internetu. Keď vyjde nová verzia, na úvodnej obrazovke sa ukáže tlačidlo **Aktualizovať**.
 
 ## Ako si stiahnuť súbory
 

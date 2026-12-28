@@ -1,5 +1,5 @@
 /* Hranie bez internetu. S internetom sa vždy pýta na najnovšiu verziu, bez neho použije uloženú. */
-const SKLAD = 'vesmirne-preteky-3';
+const SKLAD = 'vesmirne-preteky-4';
 const SUBORY = ['./', 'index.html', 'hlas.js', 'hlas-data-3.js', 'slova.js', 'pismo.css', 'manifest.webmanifest', 'ikony/ikona-192.png', 'ikony/ikona-512.png'];
 
 self.addEventListener('install', e => {
@@ -15,6 +15,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET' || !r.url.startsWith(self.registration.scope)) return;
+  /* Zisťovanie a sťahovanie novej verzie ide vždy priamo na internet */
+  if (r.cache === 'no-store' || r.cache === 'reload') return;
   e.respondWith((async () => {
     const sklad = await caches.open(SKLAD);
     const ulozene = await sklad.match(r, { ignoreSearch: true });
