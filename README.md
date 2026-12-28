@@ -43,12 +43,11 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data.js`: samotné nahrávky
+- `hlas-data-2.js`: samotné nahrávky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
 
 ## Použité diela
 
-- Slovenský hlas: Piper `sk_SK-lili-medium`, dáta [NabuCasa voice-datasets](https://github.com/NabuCasa/voice-datasets), CC0
-- Anglický hlas: Piper `en_GB-alba-medium`, dáta [CSTR, University of Edinburgh](https://datashare.ed.ac.uk/handle/10283/3270), CC BY 4.0
+- Slovenský a anglický hlas: vytvorený v [Supertonic 3](https://github.com/supertone-inc/supertonic), Supertone Inc.
 - Písmo Baloo 2, SIL Open Font License 1.1 (`licencie/Baloo-2-OFL.txt`)
