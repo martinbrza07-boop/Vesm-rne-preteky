@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sk"><head><meta charset="utf-8">
 <title>Vesmírne preteky</title>
-<meta name="claude:search" content="Slovak learning games for two children: cars for age 4 and rockets for age 7. Over thirty short games with a spoken Slovak voice: colours, colouring in, puzzles, traffic light, counting, sums up to 10, clocks, mazes, first English words, a space quiz and two-player memory (pexeso). Bright modern look with a teal space sky and big buttons; stars unlock vehicle upgrades.">
+<meta name="claude:search" content="Slovak learning games for two children: cars for age 4 and rockets for age 7. Over thirty short games with a spoken Slovak voice: colours, puzzles, counting, sums up to 10, building words from syllables and letters, sentences, themed English vocabulary lessons, clocks, mazes, a space quiz and two-player memory (pexeso). Sleek dark space look with glass panels; stars unlock vehicle upgrades.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="pismo.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikony/ikona-192.png"><link rel="apple-touch-icon" href="ikony/ikona-192.png"><meta name="theme-color" content="#06202f">
@@ -117,27 +117,65 @@ details{border-radius:26px;background:#06283ad9}
 .simon{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(100%,46vh);margin:auto}.simon button{background:none;padding:6px;border-radius:50%;opacity:.55;transition:.15s}.simon .lit{opacity:1;transform:scale(1.1);background:#ffffff66}
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden}.conf i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:conf 3s linear forwards}@keyframes conf{to{transform:translateY(110vh) rotate(720deg)}}
 @media (prefers-reduced-motion:reduce){.conf{display:none}.fall{height:auto;padding-top:20px}}
+/* Vzhľad 2: tmavé sklo, čisté plochy, farba podľa hráča */
+:root{--deep:#0c1a2c;--dark:#0c1a2c;--sky:#4cc9f0;--sun:#ffc64d;--coral:#ff6f61;--ac:#4cc9f0;--ac2:#2f7cf6;--glass:#ffffff14;--line:#ffffff24}
+body{background:#08111f;font-family:"Outfit Variable","Outfit",system-ui,sans-serif;font-weight:500}
+body[data-k=a]{--ac:#ffa24d;--ac2:#f0525f}
+h1,h2,b,.btn,.num,.sum,.stars{font-weight:700;letter-spacing:-.01em}
+#app{padding-top:16px}
+.ic,.stars{background:var(--glass);border:1px solid var(--line);border-radius:16px;height:48px}.ic{width:48px;padding:11px}
+.track i{height:8px;background:var(--line)}.track i.on{background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.home h1{text-align:left;font-size:clamp(36px,10vw,60px);margin:6px 2px 18px}
+.panel,.wide,.btn,.num,.txt,.tile,.seg button,.pad button{box-shadow:none}
+.pick .panel{border-radius:28px;color:#fff;box-shadow:0 18px 40px #0006;padding:16px 14px 18px;align-items:flex-start}.pick .panel b{font-size:clamp(22px,6vw,32px);text-align:left}.pick .panel small{background:#0000002e;color:#fff;font-size:15px}
+.pick .panel .art svg{animation:none;filter:drop-shadow(0 14px 14px #0000004d)}
+.wide{background:var(--glass);border:1px solid var(--line);color:#fff;border-radius:24px;font-size:21px;padding:12px 20px;min-height:76px}.wide svg{width:52px}
+details{background:var(--glass);border:1px solid var(--line);border-radius:20px}details .btn.q{background:#ffffff1f!important}
+.btn{background:linear-gradient(100deg,var(--ac),var(--ac2));color:#fff;border-radius:18px;font-size:19px;min-height:54px;padding:12px 26px;text-shadow:0 1px 2px #0004}.btn.q{background:var(--glass);border:1px solid var(--line);text-shadow:none}
+.me{background:var(--glass);border:1px solid var(--line);border-radius:26px}.me h2{font-size:24px}.lvl{height:8px;background:var(--line)}.lvl i{background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.sec{font-size:19px;color:#b9c9dc;margin:22px 4px 10px}.mt{margin:8px 4px 16px}
+.tiles{gap:10px}.tiles .panel{background:var(--glass)!important;border:1px solid var(--line);border-radius:24px;color:#fff;height:auto;padding:10px 10px 12px;justify-content:flex-start;gap:8px}.tiles .panel b{font-size:17px;font-weight:600;line-height:1.2}
+.tiles .art{flex:none;height:100px;background:#e6eef7;border-radius:16px}.tiles .art svg{height:70px;width:104px}
+.tiles .panel small{background:none;color:#b9c9dc;font-size:15px;padding:0}
+.game>h2{background:none;padding:0;font-size:clamp(24px,6.4vw,34px);max-width:22em}
+.num,.txt,.tile{background:#f4f8fc;border-radius:20px;box-shadow:0 8px 18px #0005}.num{min-height:78px;font-size:38px}
+.num.ok,.tile.ok,.txt.ok{background:#a8f0c6}.yes{background:#a8f0c6}.nie{background:#ffc2b8}
+.num:disabled,.tile:disabled,.txt:disabled{opacity:.75}
+.slots span{background:var(--glass);border:1px solid var(--line);border-radius:14px}.slots .f{background:#f4f8fc;color:var(--dark)}
+.road{background:#1b2838;border-block:2px solid #ffffff59}
+.pad button{background:var(--glass);border:1px solid var(--line)}.pad svg path{stroke:#fff}
+.omal{border-radius:22px}.paid{background:var(--glass);border:1px solid var(--line)}.fact{background:var(--glass);border:1px solid var(--line);font-weight:500}
+.duo div{background:var(--glass)}.cards button{background:linear-gradient(145deg,#2f7cf6,#1b3f8f);border-radius:16px}.cards .up,.cards .got{background:#f4f8fc}.cards .got{opacity:.35}
+.seg button{background:var(--glass)!important;border:1px solid var(--line)}.seg .on{background:#f4f8fc!important}
+.sel{background:#bfe9fb!important;transform:none;box-shadow:0 0 0 4px var(--ac)}
+.kusy{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.kusy button{background:#f4f8fc;color:var(--dark);border-radius:16px;min-width:60px;min-height:60px;padding:4px 14px;font-size:30px;font-weight:700;box-shadow:0 8px 18px #0005}.kusy button[disabled]{visibility:hidden}.kusy .hint{background:var(--sun);box-shadow:0 0 0 4px #fff}
+.slots.pis span{flex:0 1 50px;height:58px;font-size:30px}.slots.slab span{flex:0 1 110px;font-size:30px}.slots.vet{flex-wrap:wrap}.slots.vet span{flex:0 0 auto;min-width:74px;height:54px;padding:0 14px;font-size:23px}.kusy.vet button{font-size:23px}
+.p4{grid-template-columns:repeat(4,1fr)}
+.karta{align-items:center}.karta h1{font-size:clamp(40px,12vw,64px)}.karta .pic{width:min(58vw,240px);background:#e6eef7;border-radius:32px;padding:26px}.karta p{color:#b9c9dc}.karta .pre{font-size:24px}.slovo{font-size:clamp(44px,13vw,72px)}
+.play{width:112px;height:112px;border-radius:50%;padding:30px;background:linear-gradient(140deg,var(--ac),var(--ac2));box-shadow:0 14px 34px #0007}
+.pary{display:grid;grid-template-columns:1fr 1.4fr;gap:14px;max-width:460px;width:100%;margin:auto}.pary>div{display:grid;gap:12px}.pary button{height:92px;min-height:0;padding:10px}.pary svg{height:64px}.pary .txt b{font-size:22px}
+.wash .mid{width:66%;margin:auto}
 </style>
 <script src="hlas.js"></script>
+<script src="slova.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s),app=$('#app'),R=n=>Math.floor(Math.random()*n),mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=R(i--);[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const S=(w,h,x)=>`<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">${x}</svg>`;
-const wheel=x=>`<circle cx="${x}" cy="66" r="13" fill="#17262c"/><circle cx="${x}" cy="66" r="6" fill="#dfe8ea"/>`;
+const wheel=x=>`<circle cx="${x}" cy="66" r="13" fill="#33465c"/><circle cx="${x}" cy="66" r="7.500" fill="#dfe8ea"/><circle cx="${x}" cy="66" r="2.500" fill="#33465c"/>`;
 const starP='M20 2l5.600 11.600 12.600 1.700-9.200 8.800 2.300 12.600L20 30.500 8.700 36.700 11 24.100 1.800 15.300l12.600-1.700z';
 const star=S(40,40,`<path d="${starP}" fill="#ffd447"/>`);
 /* Obrázky */
 const car=(c='#ff7059',l=0)=>S(140,82,`
 ${l>2?'<path d="M10 50l-26-7 9 8-14 5 15 4-8 8 24-6z" fill="#ffd447"/><path d="M10 53l-13-2 6 5-6 5 13-1z" fill="#ff7059"/>':''}
-${l>1?'<path d="M6 24h26v7H22l3 14h-8l-3-14H6z" fill="#17262c"/>':''}
-<path d="M8 62V48q0-8 9-9l19-3 13-18q4-6 12-6h22q8 0 13 6l13 17 17 4q8 2 8 11v12z" fill="${c}"/>
-<path d="M8 62V54h126v8z" fill="#000" opacity=".18"/>
-<path d="M46 36l9-13q2-3 7-3h9v16zM77 20h6q5 0 8 4l9 12H77z" fill="#d6f6fa"/><path d="M46 36l9-13q2-3 7-3l-7 16z" fill="#fff"/>
-${l>0?'<path d="M36 45h84v5H36z" fill="#fff"/>':''}
-<path d="M126 44h8v7h-8q-3-3 0-7z" fill="#fff3b0"/>${wheel(36)}${wheel(106)}
-${l>3?'<path d="M66 12V-12" stroke="#fff" stroke-width="3"/><path d="M66-12l22 6-22 7z" fill="#ffd447"/>':''}
-${l>4?`<g transform="translate(66 41) scale(.55)"><path d="${starP}" fill="#ffd447" stroke="#08262f" stroke-width="3"/></g>`:''}`);
+${l>1?'<path d="M2 28h26v6H18l3 12h-8l-3-12H2z" fill="#9fb2c4"/>':''}
+<path d="M4 61q-2-12 8-15l22-6q16-17 38-18h10q17 1 31 17l16 5q9 3 9 13v3q0 3-4 3H8q-4 0-4-2z" fill="${c}"/><path d="M4 61q-1-5 0-8h134q0 5-1 7 0 3-4 3H8q-4 0-4-2z" fill="#000" opacity=".2"/><path d="M34 40q16-17 38-18h10q17 1 31 17-24-10-44-9-20 1-35 10z" fill="#fff" opacity=".25"/>
+<path d="M45 40q11-11 27-12v12zM77 28h4q12 1 22 12H77z" fill="#12263b"/><path d="M45 40q11-11 27-12l-9 12z" fill="#fff" opacity=".28"/>
+${l>0?'<path d="M20 47h98v4H20z" fill="#fff"/>':''}
+<path d="M126 45l8 3q2 2 2 4h-9q-3-3-1-7z" fill="#fff3b0"/><path d="M4 50h7v5H4z" fill="#ff4d42"/>${wheel(36)}${wheel(106)}
+${l>3?'<path d="M66 24V-12" stroke="#fff" stroke-width="3"/><path d="M66-12l22 6-22 7z" fill="#ffd447"/>':''}
+${l>4?`<g transform="translate(66 43) scale(.5)"><path d="${starP}" fill="#ffd447" stroke="#08262f" stroke-width="3"/></g>`:''}`);
 const rocket=(l=0,f=1,c='#ff7059')=>S(100,170,`
 ${f?'<path d="M35 128q-6 24 15 40 21-16 15-40z" fill="#ffd447"/><path d="M42 128q-2 14 8 24 10-10 8-24z" fill="#ff7059"/>':''}
 ${l>3?'<path d="M2 88q8-16 16 0v44H2zM82 88q8-16 16 0v44H82z" fill="#ffd447"/><path d="M5 132h10l3 10H2zM85 132h10l3 10H82z" fill="#08262f"/>':''}
@@ -148,24 +186,18 @@ ${l>3?'<path d="M2 88q8-16 16 0v44H2zM82 88q8-16 16 0v44H82z" fill="#ffd447"/><p
 ${l>0?'<path d="M25 92h50l-1 8H26z" fill="${c}"/>':''}${l>2?'<path d="M27 106h46l-2 8H29z" fill="#54c8d6"/>':''}
 ${l>4?`<g transform="translate(35 -14) scale(.75)"><path d="${starP}" fill="#ffd447" stroke="#08262f" stroke-width="2"/></g>`:''}
 <path d="M34 128h32l-4 8H38z" fill="#08262f"/>`);
+const ico=n=>`<svg viewBox="0 0 32 32" aria-hidden="true">${window.OBR[n]}</svg>`;
 const P={
 auto:car(),
 bager:S(140,100,`<path d="M66 40L98 8l26 24-7 7-19-17-24 26z" fill="#f0a91b"/><path d="M112 36h20q4 20-16 22-10-8-4-22z" fill="#17262c"/><path d="M14 68V46h20V22h34v46z" fill="#ffc42e"/><path d="M42 29h19v19H42z" fill="#d6f6fa"/><rect x="8" y="70" width="80" height="24" rx="12" fill="#17262c"/><circle cx="21" cy="82" r="6" fill="#dfe8ea"/><circle cx="48" cy="82" r="6" fill="#dfe8ea"/><circle cx="75" cy="82" r="6" fill="#dfe8ea"/>`),
-hasici:S(140,82,`<path d="M6 62V28h86V18h26l16 24v20z" fill="#e3342f"/><path d="M100 24h15l11 17h-26z" fill="#d6f6fa"/><path d="M6 14h84M6 24h84M16 14v10M32 14v10M48 14v10M64 14v10M80 14v10" stroke="#9fb4ba" stroke-width="4"/><path d="M6 48h86v6H6z" fill="#fff"/><path d="M102 10h12v8h-12z" fill="#3aa0ff"/>${wheel(32)}${wheel(108)}`),
-autobus:S(140,82,`<rect x="6" y="8" width="128" height="56" rx="10" fill="#3f8df0"/><path d="M14 18h20v18H14zM40 18h20v18H40zM66 18h20v18H66zM92 18h16v40H92zM114 18h20v20h-20z" fill="#d6f6fa"/><path d="M6 44h82v5H6z" fill="#ffd447"/>${wheel(34)}${wheel(108)}`),
+hasici:ico('fire-engine'),
+autobus:ico('bus'),
 raketa:rocket(0),
-slnko:S(100,100,`<g stroke="#ffab2e" stroke-width="8" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>`<path d="M50 14V5" transform="rotate(${a} 50 50)"/>`).join('')}</g><circle cx="50" cy="50" r="29" fill="#ffd447"/><circle cx="41" cy="46" r="3.500"/><circle cx="59" cy="46" r="3.500"/><path d="M39 57q11 11 22 0" fill="none" stroke="#08262f" stroke-width="4" stroke-linecap="round"/>`),
-mesiac:S(100,100,`<path d="M62 8A43 43 0 1 0 92 66 36 36 0 0 1 62 8z" fill="#f3e6a8"/><circle cx="34" cy="50" r="7" fill="#d9c878"/><circle cx="50" cy="76" r="5" fill="#d9c878"/><circle cx="40" cy="27" r="4" fill="#d9c878"/>`),
-hviezda:star,
-zem:S(100,100,`<circle cx="50" cy="50" r="44" fill="#2f9be0"/><path d="M20 24q18-18 34-14l-4 14-12 4 2 12-16 8-14-4q2-12 10-20zM56 46l22-8 14 10q2 22-14 34l-12-6-2-14-10-6zM28 64l14 6-2 18q-14-4-20-14z" fill="#45b95c"/>`),
-saturn:S(130,100,`<circle cx="65" cy="50" r="33" fill="#ffb45c"/><path d="M35 38h60M32 52h66M37 66h56" stroke="#f08a3c" stroke-width="6"/><path d="M36 34Q2 56 8 66q14 16 66 0 52-18 48-34-4-10-30-4" fill="none" stroke="#54c8d6" stroke-width="8" stroke-linecap="round"/>`),
-robot:S(100,110,`<path d="M50 18V6" stroke="#5f7d86" stroke-width="5"/><circle cx="50" cy="6" r="6" fill="#ff7059"/><rect x="22" y="18" width="56" height="38" rx="10" fill="#54c8d6"/><circle cx="38" cy="35" r="7" fill="#fff"/><circle cx="62" cy="35" r="7" fill="#fff"/><circle cx="38" cy="35" r="3"/><circle cx="62" cy="35" r="3"/><path d="M40 48h20" stroke="#08262f" stroke-width="4"/><rect x="28" y="60" width="44" height="32" rx="6" fill="#ffd447"/><path d="M28 66L10 82M72 66l18 16M40 92v14M60 92v14" stroke="#5f7d86" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="75" r="6" fill="#ff7059"/>`),
-ufo:S(130,90,`<path d="M38 40q2-32 27-32t27 32z" fill="#bff3f7"/><circle cx="65" cy="30" r="12" fill="#62c654"/><circle cx="60" cy="28" r="3"/><circle cx="70" cy="28" r="3"/><ellipse cx="65" cy="50" rx="60" ry="19" fill="#93a8b0"/><ellipse cx="65" cy="45" rx="50" ry="11" fill="#cfdde1"/><circle cx="25" cy="54" r="5" fill="#ffd447"/><circle cx="52" cy="61" r="5" fill="#ff7059"/><circle cx="80" cy="61" r="5" fill="#ffd447"/><circle cx="106" cy="54" r="5" fill="#ff7059"/>`),
-kometa:S(130,90,`<path d="M4 6l84 34-14 34zM30 2l66 40-10 20z" fill="#8fe0e8"/><circle cx="94" cy="58" r="26" fill="#ff9d4d"/><circle cx="88" cy="50" r="6" fill="#d97026"/><circle cx="102" cy="66" r="7" fill="#d97026"/>`)};
+slnko:ico('sun'),mesiac:ico('crescent-moon'),hviezda:ico('star'),zem:ico('globe-showing-europe-africa'),saturn:ico('ringed-planet'),robot:ico('robot'),ufo:ico('flying-saucer'),kometa:ico('comet')};
 const I={home:S(24,24,'<path d="M12 3L2 12h3v9h5v-6h4v6h5v-9h3z" fill="#fff"/>'),on:S(24,24,'<path d="M3 9v6h4l6 5V4L7 9z" fill="#fff"/><path d="M16 8q4 4 0 8M19 5q7 7 0 14" stroke="#fff" stroke-width="2" fill="none"/>'),off:S(24,24,'<path d="M3 9v6h4l6 5V4L7 9z" fill="#fff"/><path d="M16 9l6 6M22 9l-6 6" stroke="#fff" stroke-width="2"/>'),rep:S(24,24,'<path d="M3 4h18v12H10l-5 5v-5H3z" fill="#fff"/><path d="M7 8h10M7 12h6" stroke="#08313d" stroke-width="2"/>')};
-$('#sky').innerHTML=`<svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="g1" x2="0" y2="1"><stop stop-color="#06202f"/><stop offset=".62" stop-color="#0f5f73"/><stop offset="1" stop-color="#2c93a0"/></linearGradient><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#ff9d7a"/><stop offset="1" stop-color="#e2553f"/></linearGradient></defs><rect width="400" height="800" fill="url(#g1)"/><g fill="#fff">${Array.from({length:52},(_,i)=>`<circle cx="${(i*i*37+i*91)%400}" cy="${(i*i*53+i*29)%600}" r="${1+i%3*.6}" opacity="${.3+i%4*.15}"/>`).join('')}</g><g opacity=".5"><circle cx="352" cy="118" r="54" fill="#1c7c8f"/><path d="M352 64a54 54 0 0 1 0 108 80 80 0 0 0 0-108z" fill="#0c4a5c"/><path d="M284 140Q352 168 424 88" fill="none" stroke="#7fdcea" stroke-width="7" stroke-linecap="round"/></g><path d="M0 690Q90 640 170 676T400 640V800H0z" fill="#1a7685"/><path d="M0 724Q130 660 260 706T400 700V800H0z" fill="url(#g2)"/><path d="M0 770Q150 722 400 762V800H0z" fill="#b93e30"/><ellipse cx="92" cy="732" rx="22" ry="6" fill="#d14e3a"/><ellipse cx="318" cy="736" rx="28" ry="7" fill="#d14e3a"/></svg>`;
+$('#sky').innerHTML=`<svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="g1" x2="0" y2="1"><stop stop-color="#070d19"/><stop offset=".6" stop-color="#0c2038"/><stop offset="1" stop-color="#12385a"/></linearGradient><linearGradient id="g2" x2="0" y2="1"><stop stop-color="#1d5f86"/><stop offset=".12" stop-color="#0f3352"/><stop offset=".35" stop-color="#091729"/></linearGradient><radialGradient id="g3"><stop offset=".9" stop-color="#4cc9f0" stop-opacity=".34"/><stop offset="1" stop-color="#4cc9f0" stop-opacity="0"/></radialGradient></defs><rect width="400" height="800" fill="url(#g1)"/><g fill="#fff">${Array.from({length:60},(_,i)=>`<circle cx="${(i*i*37+i*91)%400}" cy="${(i*i*53+i*29)%640}" r="${.5+i%3*.35}" opacity="${.25+i%4*.15}"/>`).join('')}</g><circle cx="200" cy="1250" r="590" fill="url(#g3)"/><circle cx="200" cy="1250" r="540" fill="url(#g2)"/></svg>`;
 /* Uložené údaje */
-let D={a:0,b:0,na:'',nb:'',mute:false,max:10,n:12};
+let D={a:0,b:0,na:'',nb:'',mute:false,max:10,n:12,en:{}};
 try{Object.assign(D,JSON.parse(localStorage.getItem('vesmirne-preteky')||'{}'))}catch(e){}
 if(!D.v2){D.v2=1;D.max=10;D.mute=false}
 const save=()=>{try{localStorage.setItem('vesmirne-preteky',JSON.stringify(D))}catch(e){}};
@@ -182,7 +214,7 @@ const run1=(el,k)=>{el.src=url[k]=url[k]||URL.createObjectURL(new Blob([bytes.su
 const play=(el,k,ok)=>bytes?run1(el,k):data.then(()=>!ok||ok()?run1(el,k):0);
 /* Mobily pustia zvuk až po ťuknutí: pri prvom ťuknutí odomkneme oba prehrávače tichom */
 addEventListener('click',()=>{const w='data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAIlYAAESsAAACABAAZGF0YQIAAAAAAA==';[au,fx].forEach(a=>{if(!a.src){a.src=w;const p=a.play();p&&p.catch(()=>{})}})},{capture:true,once:true});
-const speak=(t,l='sk',v)=>{last={t,l,v};$('#say').textContent=t;stop();if(D.mute)return;const q=clips(v||t,l),my=tok,ok=()=>my==tok;const nx=()=>{if(!ok()||!q.length)return;play(au,q.shift(),ok).catch(()=>{})};au.onended=nx;nx()};
+const speak=(t,l='sk',v)=>{last={t,l,v};$('#say').textContent=t;stop();if(D.mute)return;const q=Array.isArray(v)?v.filter(k=>H[k]):clips(v||t,l),my=tok,ok=()=>my==tok;const nx=()=>{if(!ok()||!q.length)return;play(au,q.shift(),ok).catch(()=>{})};au.onended=nx;nx()};
 const snd=n=>{if(!D.mute)play(fx,'z-'+n).catch(()=>{})};
 const good=()=>snd('good'),bad=()=>snd('bad'),tick=()=>snd('tick');
 /* Hry */
@@ -194,12 +226,12 @@ const later=(f,ms)=>{const r=run;setTimeout(()=>r==run&&f(),ms)};
 const bar=(k,tr)=>`<div class="top"><button class="ic" data-a="home" aria-label="Domov">${I.home}</button>${tr?`<button class="ic" data-a="rep" aria-label="Zopakovať zadanie">${I.rep}</button><div class="track" aria-label="Hotové ${step} z 5">${[0,1,2,3,4].map(i=>`<i class="${i<step?'on':''}"></i>`).join('')}</div>`:`<button class="ic" data-a="mute" aria-label="${D.mute?'Zapnúť zvuk':'Vypnúť zvuk'}">${D.mute?I.off:I.on}</button>`}${k?`<span class="stars" aria-label="${hv(D[k])}">${star}${D[k]}</span>`:''}</div>`;
 const V={
 home(){app.innerHTML=`<div class="top"><button class="ic" data-a="mute" aria-label="${D.mute?'Zapnúť zvuk':'Vypnúť zvuk'}">${D.mute?I.off:I.on}</button></div><div class="home"><h1>Vesmírne preteky</h1></div>
-<div class="pick">${['a','b'].map(k=>`<button class="panel" data-a="kid" data-v="${k}" style="background:${k=='a'?'#8fe0e8':'#ffb9a8'}"><span class="art"><span style="width:${k=='a'?'88%':'min(46%,120px)'}">${veh(k)}</span></span><b>${esc(nm(k))}</b><small>${hv(D[k])}</small></button>`).join('')}</div>
+<div class="pick">${['a','b'].map(k=>`<button class="panel" data-a="kid" data-v="${k}" style="background:${k=='a'?'linear-gradient(165deg,#ff9f55,#e8455f 75%)':'linear-gradient(165deg,#3fc3f2,#2458d3 75%)'}"><span class="art"><span style="width:${k=='a'?'100%':'min(56%,140px)'}">${veh(k)}</span></span><b>${esc(nm(k))}</b><small>${hv(D[k])}</small></button>`).join('')}</div>
 <button class="wide" data-a="go" data-v="mem">${P.saturn}<span>Pexeso pre dvoch</span>${P.bager}</button>
 ${ponuka?`<button class="btn" data-a="inst" style="margin-top:14px">Nainštalovať do mobilu</button>`:''}
-<details><summary>Pre rodičov</summary><label for="na">Meno mladšieho (autíčka)</label><input id="na" maxlength="14" value="${esc(D.na)}" autocomplete="off"><label for="nb">Meno staršieho (raketa)</label><input id="nb" maxlength="14" value="${esc(D.nb)}" autocomplete="off"><p style="margin-top:12px">Za každých 10 hviezdičiek dostane auto alebo raketa nové vylepšenie a od 60 hviezdičiek novú farbu. Hviezdičky a mená ostávajú uložené iba v tomto zariadení.</p><p style="margin-top:12px">Príklady pre staršieho</p><div class="seg" role="group" aria-label="Príklady" style="justify-content:flex-start;margin-top:4px">${[10,20,100].map(x=>`<button data-a="max" data-v="${x}" aria-pressed="${x==D.max}" class="${x==D.max?'on':''}" style="${x==D.max?'':'background:#0c4454'}">Do ${x}</button>`).join('')}</div><div class="row" style="justify-content:flex-start"><button class="btn" data-a="test">Vyskúšať zvuk</button></div><p id="tst" role="status"></p><p style="margin-top:12px;font-size:15px">Hlas je počítačový: Supertonic 3 (Supertone Inc.).</p><div class="row" style="justify-content:flex-start"><button class="btn q" style="background:#0c4454" data-a="reset">Vynulovať hviezdičky</button></div></details>`},
+<details><summary>Pre rodičov</summary><label for="na">Meno mladšieho (autíčka)</label><input id="na" maxlength="14" value="${esc(D.na)}" autocomplete="off"><label for="nb">Meno staršieho (raketa)</label><input id="nb" maxlength="14" value="${esc(D.nb)}" autocomplete="off"><p style="margin-top:12px">Za každých 10 hviezdičiek dostane auto alebo raketa nové vylepšenie a od 60 hviezdičiek novú farbu. Hviezdičky a mená ostávajú uložené iba v tomto zariadení.</p><p style="margin-top:12px">Príklady pre staršieho</p><div class="seg" role="group" aria-label="Príklady" style="justify-content:flex-start;margin-top:4px">${[10,20,100].map(x=>`<button data-a="max" data-v="${x}" aria-pressed="${x==D.max}" class="${x==D.max?'on':''}" style="${x==D.max?'':'background:#0c4454'}">Do ${x}</button>`).join('')}</div><div class="row" style="justify-content:flex-start"><button class="btn" data-a="test">Vyskúšať zvuk</button></div><p id="tst" role="status"></p><p style="margin-top:12px;font-size:15px">Hlas je počítačový: Supertonic 3 (Supertone Inc.). Obrázky: Fluent Emoji (Microsoft, MIT).</p><div class="row" style="justify-content:flex-start"><button class="btn q" style="background:#0c4454" data-a="reset">Vynulovať hviezdičky</button></div></details>`},
 a(){menu('a',[['prask',balloon('#3fae52'),'Praskni balóny'],['puzzle',scene('auto').replace('<svg','<svg style="border-radius:14px"').replace('preserveAspectRatio="none"',''),'Puzzle'],['rad',S(140,82,[[0,30,40],[38,18,52],[86,0,62]].map(a=>`<svg x="${a[0]*.95}" y="${74-a[2]*.6}" width="${a[2]}" height="${a[2]*.6}" viewBox="0 0 140 82">${car('#e3342f')}</svg>`).join('')),'Od najmenšieho'],['omal',S(120,84,`<path d="M10 60Q40 0 70 40T110 20" fill="none" stroke="#e3342f" stroke-width="12" stroke-linecap="round"/><path d="M14 76Q60 40 108 66" fill="none" stroke="#2f7de8" stroke-width="12" stroke-linecap="round"/>`),'Omaľovánka'],['semafor',S(120,80,'<rect x="6" y="20" width="108" height="42" rx="21" fill="#17262c"/><circle cx="28" cy="41" r="13" fill="#ff4d42"/><circle cx="60" cy="41" r="13" fill="#ffab2e"/><circle cx="92" cy="41" r="13" fill="#4fdc7c"/>'),'Semafor'],['balon',S(120,84,`<svg x="2" width="56" height="80" viewBox="0 0 80 110">${balloon('#e3342f')}</svg><svg x="60" width="56" height="80" viewBox="0 0 80 110">${balloon('#2f7de8')}</svg>`),'Farebné balóny'],['natri',bucket('#e3342f'),'Natri auto'],['zber',S(140,84,[['#3fae52',0,0],['#3fae52',72,0],['#3fae52',36,42]].map(a=>`<svg x="${a[1]}" y="${a[2]}" width="66" height="40" viewBox="0 0 140 82">${car(a[0])}</svg>`).join('')),'Pozbieraj farby'],['mies',S(130,80,`<g opacity=".9"><circle cx="48" cy="40" r="34" fill="#e3342f"/><circle cx="84" cy="40" r="34" fill="#ffd21f"/><path d="M66 11a34 34 0 0 1 0 58 34 34 0 0 1 0-58z" fill="#ff8420"/></g>`),'Miešanie farieb'],['park',S(120,84,`<path d="M12 32L60 4l48 28v50H12z" fill="#e3342f"/><path d="M26 42h68v40H26z" fill="#17262c"/><svg x="34" y="46" width="52" height="36" viewBox="0 0 140 82">${car('#e3342f')}</svg>`),'Parkovanie'],['count',T('1 2 3',34),'Koľko je áut?'],['wash',P.bager,'Umývačka'],['shadow',P.raketa.replace('<svg','<svg style="filter:brightness(0)"'),'Tiene'],['size',S(140,82,`<svg x="0" y="10" width="90" height="66" viewBox="0 0 140 82">${car('#3f8df0')}</svg><svg x="96" y="46" width="40" height="30" viewBox="0 0 140 82">${car('#3f8df0')}</svg>`),'Veľké a malé'],['odd',P.robot,'Čo sem nepatrí?'],['next',P.autobus,'Čo príde ďalej?']])},
-b(){menu('b',[['meteor',P.kometa,'Meteority'],['porov',T('3 &lt; 5',34),'Viac alebo menej'],['pravda',T('2+2=5',28),'Áno alebo nie'],['dvoj',T('7 + 3',34),'Dvojice do 10'],['obchod',coin(2),'Obchod'],['pamat',S(110,84,`<circle cx="30" cy="22" r="18" fill="#ff7059"/><circle cx="78" cy="22" r="18" fill="#fff"/><circle cx="30" cy="62" r="18" fill="#3fae52"/><circle cx="78" cy="62" r="18" fill="#2f7de8"/>`),'Zapamätaj si'],['fuel',P.raketa,'Palivo do rakety'],['obr',T('3 + 2',34),'Príklady s obrázkami'],['chyba',T('4 + ?',34),'Koľko chýba?'],['maze',S(100,100,'<rect x="6" y="6" width="88" height="88" rx="12" fill="#08313d"/><path d="M24 6v50h26M50 24h26v52M24 76h32" fill="none" stroke="#8fe0e8" stroke-width="7" stroke-linecap="round"/>'),'Bludisko'],['clock',face(3,0),'Hodiny'],['eng',T('Hello!',28),'Angličtina'],['row',T('2 4 ?',34),'Číselný rad'],['word',P.ufo,'Vesmírne slová'],['quiz',P.saturn,'Vesmírny kvíz']])},
+b(){menu('b',[['meteor',P.kometa,'Meteority'],['porov',T('3 &lt; 5',34),'Viac alebo menej'],['pravda',T('2+2=5',28),'Áno alebo nie'],['dvoj',T('7 + 3',34),'Dvojice do 10'],['obchod',coin(2),'Obchod'],['pamat',S(110,84,`<circle cx="30" cy="22" r="18" fill="#ff7059"/><circle cx="78" cy="22" r="18" fill="#fff"/><circle cx="30" cy="62" r="18" fill="#3fae52"/><circle cx="78" cy="62" r="18" fill="#2f7de8"/>`),'Zapamätaj si'],['fuel',P.raketa,'Palivo do rakety'],['obr',T('3 + 2',34),'Príklady s obrázkami'],['chyba',T('4 + ?',34),'Koľko chýba?'],['maze',S(100,100,'<rect x="6" y="6" width="88" height="88" rx="12" fill="#08313d"/><path d="M24 6v50h26M50 24h26v52M24 76h32" fill="none" stroke="#8fe0e8" stroke-width="7" stroke-linecap="round"/>'),'Bludisko'],['clock',face(3,0),'Hodiny'],['eng',T('Hello!',28),'Angličtina'],['row',T('2 4 ?',34),'Číselný rad'],['word',T('MA-MA',26),'Skladanie slov'],['veta',ico('speech-balloon'),'Poskladaj vetu'],['quiz',P.saturn,'Vesmírny kvíz']])},
 park(){
  const C=[['#e3342f','červen'],['#3f8df0','modr'],['#ffc42e','žlt'],['#45b95c','zelen'],['#ff8a2b','oranžov'],['#8d5bd1','fialov']];
  const H=[['<circle cx="20" cy="20" r="17"/>','kruhom'],['<path d="M4 4h32v32H4z"/>','štvorcom'],['<path d="M20 3l18 33H2z"/>','trojuholníkom'],[`<path d="${starP}"/>`,'hviezdou'],['<path d="M20 37Q-4 20 5 8q8-8 15 3 7-11 15-3 9 12-15 29z"/>','srdcom']];
@@ -215,20 +247,17 @@ fuel(){
  const m=D.max,plus=R(2);let a,b,r;if(plus){r=2+R(m-1);a=1+R(r-1);b=r-a}else{a=2+R(m-1);b=1+R(a);r=a-b}G={r};
  const o=new Set([r]),d=m==100?[1,2,10]:[1,2,3];while(o.size<4){const x=r+(R(2)?1:-1)*d[R(3)]*(1+R(2));if(x>=0&&x<=m)o.add(x)}
  app.innerHTML=bar('b',1)+`<div class="game"><div class="fuel"><div class="r" id="hero">${veh('b',0)}</div><div><p>Natankuj raketu</p><div class="sum">${a} ${plus?'+':'−'} ${b}</div></div></div><div class="four">${mix(o).map(x=>`<button class="num" data-a="num" data-v="${x}">${x}</button>`).join('')}</div></div>`;speak(`Koľko je ${a} ${plus?'plus':'mínus'} ${b}?`)},
-word(){
- const W=[['UFO','ufo'],['AUTO','auto'],['ZEM','zem'],['ROBOT','robot'],['SLNKO','slnko'],['RAKETA','raketa'],['MESIAC','mesiac'],['SATURN','saturn'],['KOMÉTA','kometa'],['HVIEZDA','hviezda'],['BAGER','bager'],['AUTOBUS','autobus']];
- if(!step||!V.deck)V.deck=mix(W);const w=V.deck[step];G={w:w[0],i:0};
- app.innerHTML=bar('b',1)+`<div class="game"><h2>Poskladaj slovo</h2><div class="pic">${P[w[1]].replace('<svg','<svg style="max-height:24vh"')}</div><div class="slots">${[...w[0]].map(()=>'<span></span>').join('')}</div><div class="let">${mix(w[0]).map(l=>`<button data-a="let" data-v="${l}">${l}</button>`).join('')}</div><div><button class="btn q" data-a="hint">Poraď mi</button></div></div>`;speak('Poskladaj slovo '+w[0].toLowerCase())},
 mem(){
  const n=D.n;G={c:mix(mix(Object.keys(P)).slice(0,n/2).flatMap(x=>[x,x])),up:[],got:[],p:R(2),s:[0,0]};memo();speak(`Pexeso. Začína ${nm('ab'[G.p])}.`,'sk',G.p?'Pexeso. Začína raketa.':'Pexeso. Začínajú autíčka.')}
 };
-const memo=()=>{const f=document.activeElement?.dataset?.v;app.innerHTML=bar()+`<div class="game"><div class="duo">${[0,1].map(i=>`<div class="${G.p==i?'on':''}" style="--c:${i?'#ffb9a8':'#8fe0e8'}">${i?rocket(0):car()}<span>${esc(nm('ab'[i]))}</span><b>${G.s[i]}</b></div>`).join('')}</div><div class="cards">${G.c.map((x,i)=>{const o=G.up.includes(i)||G.got.includes(i);return`<button data-a="card" data-v="${i}" class="${G.got.includes(i)?'got':o?'up':''}" aria-label="Karta ${i+1}${o?', '+x:''}">${o?P[x]:S(40,40,'<circle cx="20" cy="20" r="15" fill="#d9543f"/><circle cx="14" cy="15" r="4" fill="#ff7059"/><circle cx="25" cy="25" r="5" fill="#ff7059"/>')}</button>`}).join('')}</div><div class="seg" role="group" aria-label="Počet kariet">${[12,16,24].map(x=>`<button data-a="size" data-v="${x}" class="${x==D.n?'on':''}" aria-pressed="${x==D.n}">${x} kariet</button>`).join('')}</div></div>`;if(f)$(`[data-a=card][data-v="${f}"]`)?.focus()};
+const memo=()=>{const f=document.activeElement?.dataset?.v;app.innerHTML=bar()+`<div class="game"><div class="duo">${[0,1].map(i=>`<div class="${G.p==i?'on':''}" style="--c:${i?'#8edcf7':'#ffc08a'}">${i?rocket(0):car()}<span>${esc(nm('ab'[i]))}</span><b>${G.s[i]}</b></div>`).join('')}</div><div class="cards">${G.c.map((x,i)=>{const o=G.up.includes(i)||G.got.includes(i);return`<button data-a="card" data-v="${i}" class="${G.got.includes(i)?'got':o?'up':''}" aria-label="Karta ${i+1}${o?', '+x:''}">${o?P[x]:S(40,40,'<circle cx="20" cy="20" r="15" fill="#d9543f"/><circle cx="14" cy="15" r="4" fill="#ff7059"/><circle cx="25" cy="25" r="5" fill="#ff7059"/>')}</button>`}).join('')}</div><div class="seg" role="group" aria-label="Počet kariet">${[12,16,24].map(x=>`<button data-a="size" data-v="${x}" class="${x==D.n?'on':''}" aria-pressed="${x==D.n}">${x} kariet</button>`).join('')}</div></div>`;if(f)$(`[data-a=card][data-v="${f}"]`)?.focus()};
 const SEC={a:[['Farby',['balon','natri','zber','mies','omal','semafor']],['Čísla',['count','prask']],['Hľadaj a skladaj',['park','puzzle','shadow','size','rad','odd','next','wash']]],
-b:[['Príklady do 10',['fuel','obr','meteor','chyba','pravda','dvoj','porov','obchod','row']],['Písmená a slová',['word','eng']],['Hlavolamy',['maze','pamat','clock','quiz']]]};
-const menu=(k,g)=>{const m=Object.fromEntries(g.map(x=>[x[0],x]));let c=0;app.innerHTML=bar(k)+`<div class="me"><div class="v ${k=='b'?'r':''}">${veh(k)}</div><div><h2>Ahoj, ${esc(nm(k))}!</h2><p>${lvl(k)<5?'Do ďalšieho vylepšenia':'Do novej farby'}: ${hv(10-D[k]%10)}</p><div class="lvl"><i style="width:${D[k]%10*10}%"></i></div></div></div>`+SEC[k].map(([t,l])=>`<h2 class="sec">${k=='b'&&t[0]=='P'&&t[1]=='r'?'Príklady do '+D.max:t}</h2><div class="tiles">${l.map(v=>{const x=m[v];return`<button class="panel" data-a="go" data-v="${v}" style="background:${['#7fdcea','#ffd23f','#ffb09c'][c++%3]}"><span class="art">${x[1]}</span><b>${x[2]}</b></button>`}).join('')}</div>`).join('');speak('Čo si zahráme?')};
-const show=v=>{run++;$('.conf')?.remove();lock=false;view=v;V[v]();scrollTo(0,0)};
-const start=v=>{step=0;show(v)};
-const win=(k,t,l,w)=>{lock=true;step++;const o=Math.floor(D[k]/10);D[k]+=G.b||1;if(Math.floor(D[k]/10)>o)V.nu=true;save();good();speak(t,l);const tr=document.querySelectorAll('.track i')[step-1];tr&&tr.classList.add('on');const st=$('.stars');if(st){st.innerHTML=star+D[k];st.classList.add('pop')}if(!w)later(()=>step<5?show(view):end(k),step==5&&view=='fuel'?2100:1500)};
+b:[['Príklady do 10',['fuel','obr','meteor','chyba','pravda','dvoj','porov','obchod','row']],['Slová a angličtina',['word','veta','eng']],['Hlavolamy',['maze','pamat','clock','quiz']]]};
+const menu=(k,g)=>{const m=Object.fromEntries(g.map(x=>[x[0],x]));let c=0;app.innerHTML=bar(k)+`<div class="me"><div class="v ${k=='b'?'r':''}">${veh(k)}</div><div><h2>Ahoj, ${esc(nm(k))}!</h2><p>${lvl(k)<5?'Do ďalšieho vylepšenia':'Do novej farby'}: ${hv(10-D[k]%10)}</p><div class="lvl"><i style="width:${D[k]%10*10}%"></i></div></div></div>`+SEC[k].map(([t,l])=>`<h2 class="sec">${k=='b'&&t[0]=='P'&&t[1]=='r'?'Príklady do '+D.max:t}</h2><div class="tiles">${l.map(v=>{const x=m[v];return`<button class="panel" data-a="go" data-v="${v}" style="background:none"><span class="art">${x[1]}</span><b>${x[2]}</b></button>`}).join('')}</div>`).join('');speak('Čo si zahráme?')};
+const show=v=>{run++;$('.conf')?.remove();lock=false;view=v;const k0=v=='home'||v=='mem'?'':v=='a'||v=='b'?v:SEC.a.some(x=>x[1].includes(v))?'a':'b';document.body.dataset.k=k0;V[v]();scrollTo(0,0)};
+let L=null;
+const start=v=>{step=0;L=null;show(v)};
+const win=(k,t,l,w)=>{lock=true;step++;const o=Math.floor(D[k]/10);D[k]+=G.b||1;if(Math.floor(D[k]/10)>o)V.nu=true;save();good();speak(t,l);const tr=document.querySelectorAll('.track i')[step-1];tr&&tr.classList.add('on');const st=$('.stars');if(st){st.innerHTML=star+D[k];st.classList.add('pop')}if(!w)later(()=>step<5?show(view):end(k),Math.max(step==5&&view=='fuel'?2100:1500,500+t.length*75))};
 const end=k=>{run++;lock=false;const g=view,nu=V.nu;V.nu=false;view='end';const t=nu?(k=='a'?'Máš vylepšené auto!':'Máš vylepšenú raketu!'):k=='a'?'Výborne, si v cieli!':'Výborne, letíme ďalej!';snd('end');party();
  app.innerHTML=bar(k)+`<div class="end"><div class="v ${k=='a'?'car':'rocket'}">${veh(k)}</div><h1>${t}</h1><p>${lvl(k)<5?'Do ďalšieho vylepšenia':'Do novej farby'}: ${hv(10-D[k]%10)}</p><div class="row"><button class="btn" data-a="go" data-v="${g}">Ešte raz</button><button class="btn q" data-a="kid" data-v="${k}">Iná hra</button></div></div>`;speak(t)};
 const no=(b,t)=>{b.classList.remove('wob');void b.offsetWidth;b.classList.add('wob');bad();if(t)speak(t),last=G.q||last};
@@ -240,15 +269,13 @@ home(){stop();show('home')},
 rep(){speak(last.t,last.l,last.v)},
 mute(){D.mute=!D.mute;save();if(D.mute)stop();if(view=='mem'||view=='end'){const b=$('[data-a=mute]');b.innerHTML=D.mute?I.off:I.on;b.setAttribute('aria-label',D.mute?'Zapnúť zvuk':'Vypnúť zvuk')}else show(view)},
 kid(v){show(v)},go(v){start(v)},
-reset(v,b){if(!b.dataset.s){b.dataset.s=1;b.textContent='Naozaj vynulovať? Ťukni znova';return}D.a=D.b=0;save();show('home')},
+reset(v,b){if(!b.dataset.s){b.dataset.s=1;b.textContent='Naozaj vynulovať? Ťukni znova';return}D.a=D.b=0;D.en={};save();show('home')},
 park(v,b){if(lock)return;const q=last;if(v!=G.k){no(b,'Skús inú garáž.');last=q;return}
  const h=$('#hero'),x=h.getBoundingClientRect(),y=b.getBoundingClientRect();h.style.transform=`translate(${y.x+y.width/2-x.x-x.width/2}px,${y.y+y.height*.75-x.y-x.height/2}px) scale(${y.width*.55/x.width})`;win('a',praise())},
 tap(v,b){if(lock||b.dataset.n)return;b.dataset.n=++G.c;b.insertAdjacentHTML('beforeend',`<b class="pop">${G.c}</b>`);tick();const q=last;speak(N[G.c-1]);last=q},
 num(v,b){if(lock)return;const f=view=='fuel',r=f?G.r:G.n,q=last;if(v!=r){no(b,f?'Skús to ešte raz.':'Spočítaj ich ešte raz.');last=q;return}b.classList.add('ok');if(f){const h=$('#hero');h.innerHTML=veh('b');if(step==4)h.classList.add('go')}win(f?'b':'a',praise())},
 max(v,b){D.max=+v;save();b.parentNode.querySelectorAll('button').forEach(x=>{const o=x==b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o);x.style.background=o?'':'#0c4454'})},
 test(){D.mute=false;save();const o=$('#tst'),b=$('[data-a=mute]');b.innerHTML=I.on;o.textContent='Skúšam…';play(au,'Čo si zahráme?').then(()=>o.textContent='Zvuk práve hrá. Ak ho nepočuješ, zvýš hlasitosť médií a vypni tichý režim.',e=>o.textContent='Zvuk sa nepodarilo spustiť ('+(e.message||e.name)+').')},
-let(v,b){if(lock)return;if(v!=G.w[G.i])return no(b);const s=document.querySelectorAll('.slots span')[G.i++];s.textContent=v;s.className='f pop';b.disabled=true;document.querySelectorAll('.hint').forEach(x=>x.classList.remove('hint'));tick();if(G.i==G.w.length)win('b',G.w.toLowerCase()+'! '+praise())},
-hint(){const b=[...document.querySelectorAll('.let button:not([disabled])')].find(x=>x.dataset.v==G.w[G.i]);b&&b.classList.add('hint')},
 size(v){D.n=+v;save();show('mem')},
 card(v){v=+v;if(lock||G.up.includes(v)||G.got.includes(v))return;G.up.push(v);tick();memo();if(G.up.length<2)return;lock=true;const[a,b]=G.up;
  if(G.c[a]==G.c[b])later(()=>{G.got.push(a,b);G.up=[];G.s[G.p]++;lock=false;good();memo();if(G.got.length==G.c.length)later(memEnd,900)},600);
@@ -270,7 +297,7 @@ size(){const x=deal('size',VE),big=step%2==0;choice('a',big?'Ktoré je najväč�
 odd(){let a,b;if(step<3){const x=deal('odd',AL);a=P[x];b=P[others(AL,x,1)[0]]}else{const c=mix(CC);a=car(c[0]);b=car(c[1])}choice('a','Čo sem nepatrí?','',[{h:b,ok:1},{h:a},{h:a},{h:a}],'four big')},
 next(){const c=mix(CC),q=[[0,1,0,1,0,1],[0,1,0,1,0,1],[0,0,1,0,0,1],[0,1,2,0,1,2],[0,1,1,0,1,1]][step];choice('a','Ktoré auto príde ďalej?',`<div class="road seqr">${q.slice(0,5).map(i=>`<span>${car(c[i])}</span>`).join('')}<span class="qm">?</span></div>`,[0,1,2].map(i=>({h:car(c[i]),ok:i==q[5]})))},
 wash(){const x=['auto','bager','autobus','hasici','raketa'][step],p=[[14,60],[30,36],[48,62],[50,14],[66,40],[82,62],[36,76],[70,78]];G={n:p.length};
- app.innerHTML=bar('a',1)+`<div class="game"><h2>Umy špinu!</h2><div class="wash" id="wash"><div class="${x=='raketa'?'up':''}">${P[x]}</div>${p.map((q,i)=>`<button data-a="mud" aria-label="Blato" style="left:${q[0]}%;top:${q[1]}%">${S(40,40,`<path transform="rotate(${i*67} 20 20)" d="M20 3q9-2 10 6 9 2 7 11 1 9-8 10-3 9-11 6-10 2-11-7-6-6 0-12 1-12 13-14z" fill="#6b4526"/><circle cx="15" cy="16" r="4" fill="#8a5d38"/>`)}</button>`).join('')}</div><p>Šúchaj prstom alebo ťukaj na blato</p></div>`;speak('Umy špinu! Šúchaj prstom po blate.')},
+ app.innerHTML=bar('a',1)+`<div class="game"><h2>Umy špinu!</h2><div class="wash" id="wash"><div class="${x=='raketa'?'up':x=='auto'||x=='bager'?'':'mid'}">${P[x]}</div>${p.map((q,i)=>`<button data-a="mud" aria-label="Blato" style="left:${q[0]}%;top:${q[1]}%">${S(40,40,`<path transform="rotate(${i*67} 20 20)" d="M20 3q9-2 10 6 9 2 7 11 1 9-8 10-3 9-11 6-10 2-11-7-6-6 0-12 1-12 13-14z" fill="#6b4526"/><circle cx="15" cy="16" r="4" fill="#8a5d38"/>`)}</button>`).join('')}</div><p>Šúchaj prstom alebo ťukaj na blato</p></div>`;speak('Umy špinu! Šúchaj prstom po blate.')},
 maze(){const n=5+step,c=Array.from({length:n*n},()=>[0,0,0,0]),seen=new Set([0]),st=[0];/* steny: hore, vpravo, dole, vľavo; 1 = otvorené */
  while(st.length){const i=st.at(-1),o=[0,1,2,3].map(d=>[d,go(i,d,n)]).filter(y=>y[1]>=0&&!seen.has(y[1]));if(!o.length){st.pop();continue}const[d,j]=o[R(o.length)];c[i][d]=1;c[j][(d+2)%4]=1;seen.add(j);st.push(j)}
  G={n,c,i:0};let w='';c.forEach((q,i)=>{const x=i%n*10,y=Math.floor(i/n)*10;if(!q[1])w+=`M${x+10} ${y}v10`;if(!q[2])w+=`M${x} ${y+10}h10`});
@@ -279,7 +306,6 @@ maze(){const n=5+step,c=Array.from({length:n*n},()=>[0,0,0,0]),seen=new Set([0])
 clock(){const ms=[[0],[0],[30],[30],[15,45]][step],h=1+R(12),m=ms[R(ms.length)],w=x=>(x+11)%12+1;
  const o=new Map([[h+':'+m,[h,m]]]),add=(a,b)=>o.set(w(a)+':'+b,[w(a),b]);[[h+1,m],[h-1,m],m?[h,m==15?45:m==45?15:0]:[h+3,0]].forEach(a=>add(...a));
  choice('b','Koľko je hodín?',`<div class="pic clock">${face(h,m)}</div>`,[...o.values()].map(([a,b])=>({h:`<b>${a}:${String(b).padStart(2,'0')}</b><small>${tm(a,b)}</small>`,l:tm(a,b),ok:a==h&&b==m,c:'txt'})),'four');G.say='Áno, '+tm(h,m)+'!'},
-eng(){const K=Object.keys(EN),x=deal('eng',K);if(step%2){choice('b',`Nájdi: ${EN[x]}`,'',[x,...others(K,x,3)].map(y=>({h:P[y],ok:y==x})),'four big',EN[x]);speak(EN[x],'en')}else choice('b','Ako sa to povie po anglicky?',`<div class="pic">${P[x]}</div>`,[x,...others(K,x,3)].map(y=>({h:`<b>${EN[y]}</b>`,l:EN[y],ok:y==x,c:'txt'})),'four');G.say=EN[x];G.lang='en'},
 row(){const E=D.max==10,d=E?[1,1,2,-1,2][step]:[1,2,5,10,3][step],n=5,s=E?(d==1?R(7):d==2?R(3):4+R(7)):d*(d==10?R(5):R(6)),k=1+R(4),r=s+d*k,o=new Set([r]);while(o.size<4){const x=r+(R(2)?1:-1)*(1+R(Math.abs(d)+2));if(x>=0&&(!E||x<=10))o.add(x)}
  choice('b','Ktoré číslo chýba?',`<div class="slots seq">${Array.from({length:n},(_,i)=>`<span class="${i==k?'':'f'}">${i==k?'?':s+i*d}</span>`).join('')}</div>`,[...o].map(x=>({h:x,l:x,ok:x==r,c:'num'})),'four')},
 obr(){const pl=step%2==0;let a,b,r;if(pl){r=2+R(9);a=1+R(r-1);b=r-a}else{a=2+R(9);b=1+R(a);r=a-b}const x=['ufo','hviezda','auto','kometa','robot'][step],it=(n,c='')=>Array(n).fill(`<span class="${c}">${P[x]}</span>`).join('');
@@ -289,10 +315,9 @@ quiz(){const q=deal('quiz',Q);choice('b',q[0],`<div class="pic sm">${P[q[5]]}</d
 });
 const near=(r,m)=>{const o=new Set([r]);while(o.size<4){const x=r+(R(2)?1:-1)*(1+R(4));if(x>=0&&x<=m)o.add(x)}return[...o].map(x=>({h:x,l:x,ok:x==r,c:'num'}))};
 const go=(i,d,n)=>{const x=i%n,y=Math.floor(i/n);return d==0?(y?i-n:-1):d==1?(x<n-1?i+1:-1):d==2?(y<n-1?i+n:-1):(x?i-1:-1)};
-const face=(h,m)=>S(100,100,`<circle cx="50" cy="50" r="47" fill="#ff7059"/><circle cx="50" cy="50" r="41" fill="#fff"/><g font-family="'Baloo 2 Variable','Baloo 2',sans-serif" font-weight="800" font-size="10" text-anchor="middle" fill="#08262f">${Array.from({length:12},(_,i)=>{const a=(i+1)*Math.PI/6;return`<text x="${50+33*Math.sin(a)}" y="${53.5-33*Math.cos(a)}">${i+1}</text>`}).join('')}</g><g stroke-linecap="round"><path d="M50 50V31" stroke="#08262f" stroke-width="6" transform="rotate(${h*30+m/2} 50 50)"/><path d="M50 50V20" stroke="#1f8fa0" stroke-width="3.500" transform="rotate(${m*6} 50 50)"/></g><circle cx="50" cy="50" r="4" fill="#ff7059"/>`);
+const face=(h,m)=>S(100,100,`<circle cx="50" cy="50" r="47" fill="#ff7059"/><circle cx="50" cy="50" r="41" fill="#fff"/><g font-family="'Outfit Variable',sans-serif" font-weight="800" font-size="10" text-anchor="middle" fill="#08262f">${Array.from({length:12},(_,i)=>{const a=(i+1)*Math.PI/6;return`<text x="${50+33*Math.sin(a)}" y="${53.5-33*Math.cos(a)}">${i+1}</text>`}).join('')}</g><g stroke-linecap="round"><path d="M50 50V31" stroke="#08262f" stroke-width="6" transform="rotate(${h*30+m/2} 50 50)"/><path d="M50 50V20" stroke="#1f8fa0" stroke-width="3.500" transform="rotate(${m*6} 50 50)"/></g><circle cx="50" cy="50" r="4" fill="#ff7059"/>`);
 const H1=['jedna hodina','dve hodiny','tri hodiny','štyri hodiny','päť hodín','šesť hodín','sedem hodín','osem hodín','deväť hodín','desať hodín','jedenásť hodín','dvanásť hodín'],H2=['jednej','druhej','tretej','štvrtej','piatej','šiestej','siedmej','ôsmej','deviatej','desiatej','jedenástej','dvanástej'],H3=['jednu','dve','tri','štyri','päť','šesť','sedem','osem','deväť','desať','jedenásť','dvanásť'];
 const tm=(h,m)=>m==0?H1[h-1]:m==30?'pol '+H2[h%12]:(m==15?'štvrť na ':'trištvrte na ')+H3[h%12];
-const EN={auto:'car',bager:'digger',hasici:'fire truck',autobus:'bus',raketa:'rocket',slnko:'sun',mesiac:'moon',hviezda:'star',zem:'Earth',robot:'robot',kometa:'comet'};
 const Q=[['Ktorá planéta je najbližšie k Slnku?','Merkúr','Venuša','Mars','Merkúr je najbližšie k Slnku a je aj najmenšia planéta.','slnko'],
 ['Ktorá planéta je najväčšia?','Jupiter','Zem','Neptún','Do Jupitera by sa zmestilo vyše tisíc Zemí.','saturn'],
 ['Ktorú planétu voláme červená?','Mars','Neptún','Venuša','Mars je červený, lebo má v pôde hrdzu.','kometa'],
@@ -310,7 +335,7 @@ const Q=[['Ktorá planéta je najbližšie k Slnku?','Merkúr','Venuša','Mars',
 ['Ako sa volá naša galaxia?','Mliečna cesta','Veľký voz','Saturn','V Mliečnej ceste sú miliardy hviezd a Slnko je jedna z nich.','hviezda']];
 const mv=d=>{if(lock||!G.c||!G.c[G.i][d])return false;G.i=go(G.i,d,G.n);const x=G.i%G.n*10,y=Math.floor(G.i/G.n)*10;$('#ship').style.transform=`translate(${x}px,${y}px)`;const t=$('#trail');t.setAttribute('d',t.getAttribute('d')+`L${x+5} ${y+5}`);if(G.i==G.n*G.n-1)win('b','Si tam! '+praise());return true};
 Object.assign(A,{
-pick(v,b){if(lock)return;const q=last;if(v!=1){no(b,'Skús to ešte raz.');last=q;return}b.classList.add('ok');win(G.k,G.say||G.fact||praise(),G.lang,G.fact);if(G.fact)b.parentNode.outerHTML=`<p class="fact pop">${G.fact}</p><div><button class="btn" data-a="more">Ďalej</button></div>`},
+pick(v,b){if(lock)return;const q=last;if(v!=1){no(b,'Skús to ešte raz.');last=q;return}b.classList.add('ok');if(G.fill){const f=$('.slots span:not(.f)');f.textContent=G.fill;f.className='f pop'}win(G.k,G.say||G.fact||praise(),G.lang,G.fact);if(G.fact)b.parentNode.outerHTML=`<p class="fact pop">${G.fact}</p><div><button class="btn" data-a="more">Ďalej</button></div>`},
 more(){step<5?show(view):end(G.k)},
 mud(v,b){if(lock||!b.isConnected)return;b.remove();tick();if(!--G.n){$('#wash').classList.add('pop');win('a','Čisté ako nové!')}},
 move(v,b){if(!mv(+v))no(b)}
@@ -320,7 +345,7 @@ app.addEventListener('pointermove',e=>{if(!e.buttons)return;const el=document.el
  if(view=='maze'&&!lock){const r=$('#maze').getBoundingClientRect(),n=G.n,x=Math.floor((e.clientX-r.x)/r.width*n),y=Math.floor((e.clientY-r.y)/r.height*n);if(x<0||y<0||x>=n||y>=n)return;for(let k=0;k<n&&!lock;k++){const dx=x-G.i%n,dy=y-Math.floor(G.i/n);if(!!dx==!!dy||!mv(dx>0?1:dx<0?3:dy>0?2:0))break}}});
 app.addEventListener('pointerdown',e=>{if(e.target.closest('#wash,#maze'))try{e.target.releasePointerCapture(e.pointerId)}catch(x){}});
 addEventListener('keydown',e=>{const d=['ArrowUp','ArrowRight','ArrowDown','ArrowLeft'].indexOf(e.key);if(view=='maze'&&d>=0){e.preventDefault();mv(d)}});
-const T=(t,s=26)=>S(120,80,`<rect x="4" y="8" width="112" height="64" rx="16" fill="#08313d"/><text x="60" y="50" text-anchor="middle" font-family="'Baloo 2 Variable','Baloo 2',sans-serif" font-weight="800" font-size="${s}" fill="#fff">${t}</text>`);
+const T=(t,s=26)=>S(120,80,`<rect x="4" y="8" width="112" height="64" rx="16" fill="#183453"/><text x="60" y="50" text-anchor="middle" font-family="'Outfit Variable',sans-serif" font-weight="800" font-size="${s}" fill="#fff">${t}</text>`);
 /* Farby */
 const F=[['#e3342f','červen'],['#2f7de8','modr'],['#ffd21f','žlt'],['#3fae52','zelen'],['#ff8420','oranžov'],['#8a4fd0','fialov'],['#ff8fc4','ružov'],['#83502c','hned'],['#1b1f22','čiern'],['#ffffff','biel'],['#9aa5a9','siv']];
 const fa=i=>F[i][1]+(i==8||i==9?'a':'á'),fu=i=>F[i][1]+(i==8||i==9?'u':'ú'),fe=i=>F[i][1]+(i==8||i==9?'e':'é'),up1=s=>s[0].toUpperCase()+s.slice(1);
@@ -375,7 +400,7 @@ dvoj(){const h=mix([0,1,2,3,4,5]).slice(0,step<2?3:4);G={s:null,n:h.length};app.
 obchod(){const p=[3,4,6,8,10][step]-(step?R(2):0),x=deal('obchod',AL);G={p,s:0};app.innerHTML=bar('b',1)+`<div class="game"><h2>Stojí to ${eur(p)}. Zaplať presne.</h2><div class="shop"><div class="pic">${P[x]}</div><b class="tag">${p} €</b></div><div class="paid" aria-live="polite"><span id="coins"></span><b id="spolu">0 €</b></div><div class="coins">${[1,2,5].map(c=>`<button data-a="coin" data-v="${c}" aria-label="Minca ${c}">${coin(c)}</button>`).join('')}</div></div>`;speak(`Stojí to ${eur(p)}. Zaplať presne.`)},
 pamat(){G={q:Array.from({length:2+step},()=>R(4)),i:0};app.innerHTML=bar('b',1)+`<div class="game"><h2 id="pmt">Zapamätaj si poradie.</h2><div class="simon">${PL.map((c,i)=>`<button data-a="sim" data-v="${i}" aria-label="Planéta ${i+1}">${S(100,100,`<circle cx="50" cy="50" r="42" fill="${c}"/><path d="M50 8a42 42 0 0 1 0 84 60 60 0 0 0 0-84z" fill="#000" opacity=".16"/>${['<circle cx="34" cy="36" r="8" fill="#0002"/><circle cx="52" cy="64" r="11" fill="#0002"/>','<path d="M9 42h82M10 58h80" stroke="#0002" stroke-width="8"/>','<path d="M20 30q24 6 20 26t18 26" fill="none" stroke="#0002" stroke-width="12"/>','<path d="M4 66Q50 92 96 34" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>'][i]}`)}</button>`).join('')}</div></div>`;speak('Zapamätaj si poradie.');later(simPlay,1900)}
 });
-const coin=c=>S(60,60,`<circle cx="30" cy="30" r="28" fill="${c==5?'#c9793f':'#e0ab35'}"/><circle cx="30" cy="30" r="20" fill="${c==5?'#dd9159':'#e9eef0'}"/><text x="30" y="40" text-anchor="middle" font-family="'Baloo 2 Variable','Baloo 2',sans-serif" font-weight="800" font-size="28" fill="#08262f">${c}</text>`);
+const coin=c=>S(60,60,`<circle cx="30" cy="30" r="28" fill="${c==5?'#c9793f':'#e0ab35'}"/><circle cx="30" cy="30" r="20" fill="${c==5?'#dd9159':'#e9eef0'}"/><text x="30" y="40" text-anchor="middle" font-family="'Outfit Variable',sans-serif" font-weight="800" font-size="28" fill="#08262f">${c}</text>`);
 const simPlay=()=>{lock=true;G.i=0;$('#pmt').textContent='Zapamätaj si poradie.';G.q.forEach((x,i)=>{later(()=>{$(`[data-a=sim][data-v="${x}"]`).classList.add('lit');tick()},i*750);later(()=>$(`[data-a=sim][data-v="${x}"]`).classList.remove('lit'),i*750+480)});later(()=>{lock=false;$('#pmt').textContent='Teraz ty!';const q=last;speak('Teraz ty!');last=q},G.q.length*750+100)};
 Object.assign(A,{
 dvoj(v,b){if(lock||b.disabled)return;if(G.s==b){b.classList.remove('sel');G.s=null;return}if(!G.s){G.s=b;b.classList.add('sel');tick();return}const a=G.s;G.s=null;a.classList.remove('sel');if(+a.dataset.v+ +v==10){a.disabled=b.disabled=true;a.classList.add('ok');b.classList.add('ok');good();if(!--G.n)win('b',praise())}else{const q=last;no(a);no(b,'Skús to ešte raz.');last=q}},
@@ -384,6 +409,42 @@ sim(v,b){if(lock)return;b.classList.add('lit');later(()=>b.classList.remove('lit
 rep(){speak(last.t,last.l,last.v);if(view=='pamat'&&!lock){lock=true;later(simPlay,1600)}}
 });
 const party=()=>{const e=document.createElement('div');e.className='conf';e.innerHTML=Array.from({length:42},(_,i)=>`<i style="left:${R(100)}%;background:${PL[i%4]};animation-delay:${R(9)/10}s;animation-duration:${2+R(15)/10}s"></i>`).join('');document.body.append(e);setTimeout(()=>e.remove(),4500)};
+/* Slová a angličtina: údaje sú v slova.js */
+const dg=n=>S(100,100,`<rect x="6" y="6" width="88" height="88" rx="24" fill="#183453"/><text x="50" y="71" text-anchor="middle" font-family="'Outfit Variable',sans-serif" font-weight="700" font-size="${n>9?52:62}" fill="#fff">${n}</text>`);
+const TEMY=Object.entries(window.SLOVA).map(([t,x])=>[t,x.split('\n').map(l=>{const[o,sk,sl,en]=l.split('|');return{o,sk,sl:sl?sl.split('-'):null,en,t}})]);
+const SL=TEMY.flatMap(t=>t[1]),obr=w=>w.o[0]=='#'?S(100,100,`<circle cx="50" cy="50" r="42" fill="${w.o}" stroke="#9fb2c4" stroke-width="3"/>`):w.o[0]=='='?dg(w.o.slice(1)):ico(w.o);
+const vk=s=>/[.!?]$/.test(s)?s:up1(s)+'.',skv=w=>vk(w.sk),env=w=>'en:'+w.en;
+const UC=s=>s.toLocaleUpperCase('sk');
+/* Skladanie z kúskov: písmená, slabiky aj celé vety */
+const kusy=(t,top,seq,extra,cls,say,done,end)=>{G={k:'b',seq,i:0,done,end};app.innerHTML=bar('b',1)+`<div class="game"><h2>${t}</h2>${top}<div class="slots ${cls}">${seq.map(()=>'<span></span>').join('')}</div><div class="kusy ${cls}">${mix([...seq,...extra]).map(x=>`<button data-a="kus" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div><div><button class="btn q" data-a="porad">Poraď mi</button></div></div>`;speak(say)};
+const PISM=SL.filter(w=>!/[ !.]/.test(w.sk)&&w.o[0]!='#'&&w.o[0]!='='&&w.t!='Čo robím');
+const pic=(w,c='')=>`<div class="pic ${c}">${obr(w)}</div>`;
+Object.assign(V,{
+word(){
+ if(step==0||step==4){const w=deal(step?'sl3':'sl2',PISM.filter(w=>w.sl&&(step?w.sl.length>2:w.sl.length==2))),x=mix(PISM.filter(y=>y.sl&&y!=w).flatMap(y=>y.sl)).filter(s=>!w.sl.includes(s)).slice(0,step?1:2);kusy('Poskladaj slovo zo slabík',pic(w),w.sl.map(UC),x.map(UC),'slab','Poskladaj slovo zo slabík.',skv(w))}
+ else if(step==1){const w=deal('chp',PISM.filter(w=>w.sk.length>3)),c=[...UC(w.sk)],i=R(c.length),vow='AÁÄEÉIÍOÓÔUÚYÝ',same=vow.includes(c[i])?'AEIOU':'BDHKLMNPRSTVZ',o=[c[i],...mix([...same].filter(x=>x!=c[i]&&x!=c[i].normalize('NFD')[0]&&!(/[YÝ]/.test(c[i])&&x=='I'))).slice(0,3)];
+  choice('b','Ktoré písmeno chýba?',`${pic(w)}<div class="slots">${c.map((x,j)=>`<span class="${j==i?'':'f'}">${j==i?'?':x}</span>`).join('')}</div>`,o.map((x,j)=>({h:x,l:x,ok:!j,c:'num'})),'nums p4');G.say=skv(w)+' '+praise();G.fill=c[i]}
+ else{const w=deal('pi'+step,PISM.filter(w=>step==2?w.sk.length<5:w.sk.length>4&&w.sk.length<8)),c=[...UC(w.sk)],x=step==2?[]:mix([...'AEIOKLMNRSTV'].filter(z=>!c.includes(z))).slice(0,2);kusy('Poskladaj slovo',pic(w),c,x,'pis','Poskladaj slovo.',skv(w))}
+},
+veta(){const v=deal('veta',window.VETY);kusy('Poskladaj vetu','',v.split(' '),[],'vet','Poskladaj vetu.',v)},
+eng(){
+ if(!L){app.innerHTML=bar('b')+`<h2 class="mt">Angličtina: vyber si tému</h2><div class="tiles">${TEMY.map(([t,w],i)=>{const n=w.filter(x=>D.en[x.en]).length;return`<button class="panel" data-a="tema" data-v="${i}"><span class="art">${obr(w[t=='Farby'?1:t=='Čísla'?2:0])}</span><b>${t}</b><small>${n} z ${w.length}</small></button>`}).join('')}</div>`;speak('Vyber si tému.');return}
+ if(L.i<4){const w=L.w[L.i];app.innerHTML=bar('b')+`<div class="game karta"><p>Nové slovíčko ${L.i+1} zo 4</p>${pic(w)}<div><h1>${esc(w.en)}</h1><p class="pre">${esc(w.sk)}</p></div><div class="row"><button class="btn q" data-a="rep">Počuť znova</button><button class="btn" data-a="karta">${L.i<3?'Ďalšie':'Ideme hrať'}</button></div></div>`;speak(w.en+', '+w.sk,'en',[env(w),skv(w)]);return}
+ const w=L.w[L.q[step]],o=[w,...mix(TEMY[L.t][1].filter(x=>x!=w)).slice(0,3)],lis='<div><button class="play" data-a="rep" aria-label="Prehrať slovo">'+I.on+'</button></div>';
+ if(step==0||step==3){choice('b','Čo počuješ?',lis,o.map(x=>({h:step?`<b>${esc(x.en)}</b>`:obr(x),l:step?x.en:x.sk,ok:x==w,c:step?'txt':'tile'})),step?'four':'four big');speak('Čo počuješ?','sk',['Čo počuješ?',env(w)])}
+ if(step==1)choice('b','Ako sa to povie po anglicky?',pic(w),o.map(x=>({h:`<b>${esc(x.en)}</b>`,l:x.en,ok:x==w,c:'txt'})),'four');
+ if(step==2){choice('b','Čo to znamená?',`<h1 class="slovo">${esc(w.en)}</h1>`,o.map(x=>({h:`<b>${esc(x.sk)}</b>`,l:x.sk,ok:x==w,c:'txt'})),'four');speak('Čo to znamená?','sk',['Čo to znamená?',env(w)])}
+ if(step<4){G.say=w.en;G.lang='en';return}
+ G={k:'b',n:4,s:null};app.innerHTML=bar('b',1)+`<div class="game"><h2>Spoj obrázok so slovom</h2><div class="pary"><div>${mix(L.w).map(x=>`<button class="tile" data-a="par" data-v="${esc(x.en)}" data-t="o" aria-label="${esc(x.sk)}">${obr(x)}</button>`).join('')}</div><div>${mix(L.w).map(x=>`<button class="txt" data-a="par" data-v="${esc(x.en)}" data-t="s"><b>${esc(x.en)}</b></button>`).join('')}</div></div></div>`;speak('Spoj obrázok so slovom.')
+}
+});
+Object.assign(A,{
+kus(v,b){if(lock)return;if(v!=G.seq[G.i])return no(b);const s=document.querySelectorAll('.slots span')[G.i++];s.textContent=v;s.className='f pop';b.disabled=true;document.querySelectorAll('.hint').forEach(x=>x.classList.remove('hint'));tick();if(G.i==G.seq.length)win('b',G.done+' '+praise())},
+porad(){const b=[...document.querySelectorAll('.kusy button:not([disabled])')].find(x=>x.dataset.v==G.seq[G.i]);b&&b.classList.add('hint')},
+tema(v){const w=mix(TEMY[v][1]).sort((a,b)=>(D.en[a.en]||0)-(D.en[b.en]||0)).slice(0,4);L={t:+v,w,i:0,q:mix([0,1,2,3])};show('eng')},
+karta(){L.i++;show('eng')},
+par(v,b){if(lock||b.disabled)return;const s=G.s;if(b.dataset.t=='s')speak(v,'en');else tick();if(!s||s.dataset.t==b.dataset.t){s&&s.classList.remove('sel');G.s=b;b.classList.add('sel');return}s.classList.remove('sel');G.s=null;if(s.dataset.v!=v){no(s);no(b);return}s.disabled=b.disabled=true;s.classList.add('ok');b.classList.add('ok');good();speak(v,'en');if(!--G.n){L.w.forEach(w=>D.en[w.en]=(D.en[w.en]||0)+1);lock=true;later(()=>win('b',praise()),900)}}
+});
 const boot=d=>{const v=d&&d.view;step=0;v&&V[v]&&v!='deck'?show(v):show('home')};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({view:view=='end'?'home':view}));
 hot?.ready?hot.ready(boot):boot(hot?.data);

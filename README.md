@@ -27,10 +27,10 @@ Najjednoduchšie to ide na počítači.
 - Čísla: počítanie áut, praskanie balónov
 - Hľadanie a skladanie: parkovanie, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
 
-**Raketa (15 hier)**
+**Raketa (16 hier)**
 
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
-- Písmená a slová: skladanie slov, angličtina
+- Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (127 slovíčok a vetičiek)
 - Hlavolamy: bludisko, zapamätaj si, hodiny, vesmírny kvíz
 
 **Spolu:** pexeso pre dvoch.
@@ -43,11 +43,13 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-2.js`: samotné nahrávky
+- `hlas-data-3.js`: samotné nahrávky
+- `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
 
 ## Použité diela
 
 - Slovenský a anglický hlas: vytvorený v [Supertonic 3](https://github.com/supertone-inc/supertonic), Supertone Inc.
-- Písmo Baloo 2, SIL Open Font License 1.1 (`licencie/Baloo-2-OFL.txt`)
+- Obrázky: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), Microsoft, licencia MIT (`licencie/Fluent-Emoji-MIT.txt`)
+- Písmo Outfit, SIL Open Font License 1.1 (`licencie/Outfit-OFL.txt`)
