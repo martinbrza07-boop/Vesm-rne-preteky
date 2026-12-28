@@ -2,7 +2,16 @@
 
 Slovenské učiace hry pre dve deti: **autíčka** (asi 4 roky) a **raketa** (asi 7 rokov). Zadania číta slovenský hlas. Hra funguje bez internetu, bez reklám a bez registrácie.
 
-## Ako si hru stiahnuť
+## Hrať hneď alebo nainštalovať na mobil
+
+**https://martinbrza07-boop.github.io/Vesm-rne-preteky/**
+
+- **Android (Chrome):** otvor odkaz, ťukni na ⋮, potom **Pridať na plochu** a **Inštalovať**.
+- **iPhone (Safari):** tlačidlo zdieľania a **Pridať na plochu**.
+
+Po prvom otvorení funguje aj bez internetu a sama sa aktualizuje.
+
+## Ako si stiahnuť súbory
 
 1. Hore na tejto stránke ťukni na **Code** a potom **Download ZIP**.
 2. ZIP rozbaľ. Všetky súbory nechaj spolu v jednom priečinku.
@@ -36,6 +45,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 - `hlas.js`: zoznam nahrávok
 - `hlas-data.js`: samotné nahrávky
 - `pismo.css`: písmo
+- `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
 
 ## Použité diela
 

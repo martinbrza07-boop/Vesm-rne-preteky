@@ -4,6 +4,7 @@
 <meta name="claude:search" content="Slovak learning games for two children: cars for age 4 and rockets for age 7. Over thirty short games with a spoken Slovak voice: colours, colouring in, puzzles, traffic light, counting, sums up to 10, clocks, mazes, first English words, a space quiz and two-player memory (pexeso). Bright modern look with a teal space sky and big buttons; stars unlock vehicle upgrades.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="pismo.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikony/ikona-192.png"><link rel="apple-touch-icon" href="ikony/ikona-192.png"><meta name="theme-color" content="#06202f">
 <style>
 :root{color-scheme:dark;--bg:#0c4454;--deep:#08313d;--ink:#fff;--coral:#ff7059;--sky:#8fe0e8;--sun:#ffd447;--dark:#08262f}
 *{box-sizing:border-box;min-width:0}
@@ -382,4 +383,5 @@ const boot=d=>{const v=d&&d.view;step=0;v&&V[v]&&v!='deck'?show(v):show('home')}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({view:view=='end'?'home':view}));
 hot?.ready?hot.ready(boot):boot(hot?.data);
 }
-</script></body></html>
+</script>
+<script>if('serviceWorker'in navigator&&/(\.github\.io|^localhost)$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
