@@ -23,7 +23,7 @@ Najjednoduchšie to ide na počítači.
 
 **Autíčka (19 hier)**
 
-- Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, omaľovánky, semafor
+- Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 51 omaľovánok vrátane veľkých scén, semafor
 - Zvieratká: ako sa volá, nájdi zviera
 - Čísla a písanie: obťahovanie čiar, tvarov, písmen a číslic prstom, počítanie áut, praskanie balónov
 - Hľadanie a skladanie: parkovanie, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
