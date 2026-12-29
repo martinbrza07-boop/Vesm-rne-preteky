@@ -36,7 +36,7 @@ Najjednoduchšie to ide na počítači.
 - Čítanie: 8 krátkych príbehov s otázkami
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
-**Spolu:** pexeso pre dvoch a súboj na jednom mobile.
+**Zábavné hry pre dvoch (na jednom mobile):** vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, pexeso.
 
 **Navyše:** album so 60 nálepkami, garáž na úpravu auta a rakety, denná výzva.
 
@@ -48,7 +48,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-7.js`: samotné nahrávky
+- `hlas-data-8.js`: samotné nahrávky
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
