@@ -1,4 +1,4 @@
-# Vesmírne preteky 🚗🚀
+# Hry pre deti 🚗🚀
 
 Slovenské učiace hry pre dve deti: **autíčka** (asi 4 roky) a **raketa** (asi 7 rokov). Zadania číta slovenský hlas. Hra funguje bez internetu, bez reklám a bez registrácie.
 

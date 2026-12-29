@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="sk"><head><meta charset="utf-8">
-<title>Vesmírne preteky</title>
+<title>Hry pre deti</title>
 <meta name="claude:search" content="Slovak learning games for two children: cars for age 4 and rockets for age 7. Over thirty short games with a spoken Slovak voice: colours, puzzles, counting, sums up to 10, building words from syllables and letters, sentences, themed English vocabulary lessons, clocks, mazes, a space quiz and two-player memory (pexeso). Sleek dark space look with glass panels; stars unlock vehicle upgrades.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="pismo.css">
@@ -42,7 +42,7 @@ label{display:block;margin-top:10px}input{display:block;width:100%;margin-top:4p
 .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:14px}
 </style>
 <div id="sky" aria-hidden="true"></div>
-<main id="app"><h1>Vesmírne preteky</h1></main>
+<main id="app"><h1>Hry pre deti</h1></main>
 <div id="say" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
 <style>
 .track{display:flex;gap:8px;flex:1;max-width:260px}.track i{flex:1;height:16px;border-radius:8px;background:var(--deep)}.track i.on{background:var(--sun)}
@@ -241,7 +241,7 @@ const snd=n=>{if(!D.mute)play(fx,'z-'+n).catch(()=>{})};
 const good=()=>snd('good'),bad=()=>snd('bad'),tick=()=>snd('tick');
 /* Hry */
 /* Aktualizácie: porovná číslo verzie so súborom verzia.json na stránke */
-const VERZIA=11,APP='caches'in window&&/(\.github\.io|^localhost)$/.test(location.hostname);
+const VERZIA=12,APP='caches'in window&&/(\.github\.io|^localhost)$/.test(location.hostname);
 let nova=null;
 const zisti=async()=>{if(!APP)return null;const o=await fetch('verzia.json?t='+Date.now(),{cache:'no-store'});if(!o.ok)throw 0;const j=await o.json();const pred=nova;nova=j.verzia>VERZIA?j:null;if(nova&&!pred&&view=='home'&&!$('details')?.open)V.home();return nova};
 const aktualizuj=async()=>{const n=nova,m=(await caches.keys()).filter(k=>k.startsWith('vesmirne-preteky-'));
@@ -258,7 +258,7 @@ let run=0,view='home',step=0,lock=false,G={};
 const later=(f,ms)=>{const r=run;setTimeout(()=>r==run&&f(),ms)};
 const bar=(k,tr)=>`<div class="top"><button class="ic" data-a="home" aria-label="Domov">${I.home}</button>${tr?`<button class="ic" data-a="rep" aria-label="Zopakovať zadanie">${I.rep}</button><span class="mini-v" aria-hidden="true">${veh(k)}</span><div class="track" aria-label="Hotové ${step} z 5">${[0,1,2,3,4].map(i=>`<i class="${i<step?'on':''}"></i>`).join('')}</div>`:`<button class="ic" data-a="mute" aria-label="${D.mute?'Zapnúť zvuk':'Vypnúť zvuk'}">${D.mute?I.off:I.on}</button>`}${k?`<span class="stars" aria-label="${hv(D[k])}">${star}${D[k]}</span>`:''}</div>`;
 const V={
-home(){app.innerHTML=`<div class="top"><button class="ic" data-a="mute" aria-label="${D.mute?'Zapnúť zvuk':'Vypnúť zvuk'}">${D.mute?I.off:I.on}</button></div><div class="home"><h1>Vesmírne preteky</h1></div>${nova?`<div class="nova"><b>Je tu nová verzia hry</b><button class="btn" data-a="akt">Aktualizovať</button></div>`:''}
+home(){app.innerHTML=`<div class="top"><button class="ic" data-a="mute" aria-label="${D.mute?'Zapnúť zvuk':'Vypnúť zvuk'}">${D.mute?I.off:I.on}</button></div><div class="home"><h1>Hry pre deti</h1></div>${nova?`<div class="nova"><b>Je tu nová verzia hry</b><button class="btn" data-a="akt">Aktualizovať</button></div>`:''}
 <div class="pick">${['a','b'].map(k=>`<button class="panel" data-a="kid" data-v="${k}" style="background:${k=='a'?'linear-gradient(165deg,#ff9f55,#e8455f 75%)':'linear-gradient(165deg,#3fc3f2,#2458d3 75%)'}"><span class="art"><span style="width:${k=='a'?'100%':'min(56%,140px)'}">${veh(k)}</span></span><b>${esc(nm(k))}</b><small>${hv(D[k])}</small></button>`).join('')}</div>
 <button class="wide" data-a="go" data-v="mem">${P.saturn}<span>Pexeso pre dvoch</span>${P.bager}</button>
 ${ponuka?`<button class="btn" data-a="inst" style="margin-top:14px">Nainštalovať do mobilu</button>`:''}
