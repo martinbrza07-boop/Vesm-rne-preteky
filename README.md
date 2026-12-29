@@ -21,30 +21,34 @@ Najjednoduchšie to ide na počítači.
 
 ## Čo v nej je
 
-**Autíčka (19 hier)**
+**Autíčka (22 hier)**
 
 - Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 61 omaľovánok vrátane veľkých scén, semafor
-- Zvieratká: ako sa volá, nájdi zviera
+- Zvieratká: ako sa volá, nájdi zviera, zvuky
 - Čísla a písanie: obťahovanie čiar, tvarov, písmen a číslic prstom, počítanie áut, praskanie balónov
-- Hľadanie a skladanie: parkovanie, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
+- Prvé písmená
+- Hľadanie a skladanie: parkovanie, triedenie do košíkov, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
 
-**Raketa (18 hier)**
+**Raketa (20 hier)**
 
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): preteky s príkladmi, palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
-- Hlavolamy: bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
+- Čítanie: 8 krátkych príbehov s otázkami
+- Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
-**Spolu:** pexeso pre dvoch.
+**Spolu:** pexeso pre dvoch a súboj na jednom mobile.
+
+**Navyše:** album so 60 nálepkami, garáž na úpravu auta a rakety, denná výzva.
 
 ## Pre rodičov
 
-Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnosť príkladov, nehody pri chybe, skúška zvuku a vynulovanie hviezdičiek. Mená a hviezdičky sa ukladajú iba v danom zariadení a nikam sa neposielajú.
+Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnosť príkladov, prestávka po nastavenom čase, prehľad hrania a správnych odpovedí, nehody pri chybe, skúška zvuku a vynulovanie hviezdičiek. Mená a hviezdičky sa ukladajú iba v danom zariadení a nikam sa neposielajú.
 
 ## Súbory
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-6.js`: samotné nahrávky
+- `hlas-data-7.js`: samotné nahrávky
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
