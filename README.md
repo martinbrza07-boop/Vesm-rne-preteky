@@ -38,13 +38,13 @@ Najjednoduchšie to ide na počítači.
 
 ## Pre rodičov
 
-Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnosť príkladov, skúška zvuku a vynulovanie hviezdičiek. Mená a hviezdičky sa ukladajú iba v danom zariadení a nikam sa neposielajú.
+Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnosť príkladov, nehody pri chybe, skúška zvuku a vynulovanie hviezdičiek. Mená a hviezdičky sa ukladajú iba v danom zariadení a nikam sa neposielajú.
 
 ## Súbory
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-5.js`: samotné nahrávky
+- `hlas-data-6.js`: samotné nahrávky
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu

@@ -1,5 +1,5 @@
-/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-5.js */
-window.HLASF="hlas-data-5.js";
+/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-6.js */
+window.HLASF="hlas-data-6.js";
 window.HLAS={
 "Nájdi červenú farbu":[0, 8520],
 "Natri auto na červeno":[8520, 8040],
@@ -883,7 +883,8 @@ window.HLAS={
 "Skončil si druhý!":[5223120, 7200],
 "Skončil si tretí!":[5230320, 7200],
 "z-bad":[5237520, 2880],
-"z-end":[5240400, 3960],
-"z-good":[5244360, 3480],
-"z-tick":[5247840, 2400]
+"z-buch":[5240400, 5040],
+"z-end":[5245440, 3960],
+"z-good":[5249400, 3480],
+"z-tick":[5252880, 2400]
 };
