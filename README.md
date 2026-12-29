@@ -23,7 +23,7 @@ Najjednoduchšie to ide na počítači.
 
 **Autíčka (19 hier)**
 
-- Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 51 omaľovánok vrátane veľkých scén, semafor
+- Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 61 omaľovánok vrátane veľkých scén, semafor
 - Zvieratká: ako sa volá, nájdi zviera
 - Čísla a písanie: obťahovanie čiar, tvarov, písmen a číslic prstom, počítanie áut, praskanie balónov
 - Hľadanie a skladanie: parkovanie, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
@@ -32,7 +32,7 @@ Najjednoduchšie to ide na počítači.
 
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): preteky s príkladmi, palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
-- Hlavolamy: bludisko, zapamätaj si, hodiny, vesmírny kvíz, omaľovánky
+- Hlavolamy: bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
 **Spolu:** pexeso pre dvoch.
 
