@@ -23,8 +23,7 @@ Najjednoduchšie to ide na počítači.
 
 **Autíčka (23 hier)**
 
-- Veľké 3D preteky na štyroch tratiach
-
+- Veľké 3D preteky: 5 tratí a 7 vozidiel (vlastné auto, polícia, hasiči, sanitka, formula, monster, traktor)
 - Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 61 omaľovánok vrátane veľkých scén, semafor
 - Zvieratká: ako sa volá, nájdi zviera, zvuky
 - Čísla a písanie: obťahovanie čiar, tvarov, písmen a číslic prstom, počítanie áut, praskanie balónov
@@ -51,7 +50,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-10.js`: samotné nahrávky
+- `hlas-data-11.js`: samotné nahrávky
 - `preteky.js`, `three.min.js`: 3D preteky
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
