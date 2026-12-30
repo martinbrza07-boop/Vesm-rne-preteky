@@ -1,6 +1,6 @@
 /* Hranie bez internetu. S internetom sa vždy pýta na najnovšiu verziu, bez neho použije uloženú. */
-const SKLAD = 'vesmirne-preteky-12';
-const SUBORY = ['./', 'index.html', 'hlas.js', 'hlas-data-8.js', 'slova.js', 'pismo.css', 'manifest.webmanifest', 'ikony/ikona-192.png', 'ikony/ikona-512.png'];
+const SKLAD = 'vesmirne-preteky-13';
+const SUBORY = ['./', 'index.html', 'hlas.js', 'hlas-data-9.js', 'sach.js', 'slova.js', 'pismo.css', 'manifest.webmanifest', 'ikony/ikona-192.png', 'ikony/ikona-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SKLAD).then(c => c.addAll(SUBORY.map(u => new Request(u, { cache: 'no-cache' })))).then(() => self.skipWaiting()));

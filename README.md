@@ -29,14 +29,15 @@ Najjednoduchšie to ide na počítači.
 - Prvé písmená
 - Hľadanie a skladanie: parkovanie, triedenie do košíkov, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
 
-**Raketa (20 hier)**
+**Raketa (22 hier)**
 
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): preteky s príkladmi, palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
 - Čítanie: 8 krátkych príbehov s otázkami
+- Šach: proti počítaču na troch úrovniach a učenie pohybu figúrok
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
-**Zábavné hry pre dvoch (na jednom mobile):** vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, pexeso.
+**Zábavné hry pre dvoch (na jednom mobile):** vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, šach, pexeso.
 
 **Navyše:** album so 60 nálepkami, garáž na úpravu auta a rakety, denná výzva.
 
@@ -48,7 +49,8 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-8.js`: samotné nahrávky
+- `hlas-data-9.js`: samotné nahrávky
+- `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
 - `manifest.webmanifest`, `sw.js`, `ikony/`: inštalácia na mobil a hranie bez internetu
