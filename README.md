@@ -21,7 +21,9 @@ Najjednoduchšie to ide na počítači.
 
 ## Čo v nej je
 
-**Autíčka (22 hier)**
+**Autíčka (23 hier)**
+
+- Veľké 3D preteky na štyroch tratiach
 
 - Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 61 omaľovánok vrátane veľkých scén, semafor
 - Zvieratká: ako sa volá, nájdi zviera, zvuky
@@ -49,7 +51,8 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-9.js`: samotné nahrávky
+- `hlas-data-10.js`: samotné nahrávky
+- `preteky.js`, `three.min.js`: 3D preteky
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
@@ -59,4 +62,5 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - Slovenský a anglický hlas: vytvorený v [Supertonic 3](https://github.com/supertone-inc/supertonic), Supertone Inc.
 - Obrázky: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), Microsoft, licencia MIT (`licencie/Fluent-Emoji-MIT.txt`)
+- 3D zobrazenie: [three.js](https://threejs.org), licencia MIT (`licencie/three-MIT.txt`)
 - Písmo Outfit, SIL Open Font License 1.1 (`licencie/Outfit-OFL.txt`)

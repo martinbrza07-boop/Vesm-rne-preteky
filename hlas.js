@@ -1,5 +1,5 @@
-/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-9.js */
-window.HLASF="hlas-data-9.js";
+/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-10.js */
+window.HLASF="hlas-data-10.js";
 window.HLAS={
 "Nájdi červenú farbu":[0, 8520],
 "Natri auto na červeno":[8520, 8040],
@@ -1043,21 +1043,24 @@ window.HLAS={
 "Jazdec skáče do písmena L.":[6414000, 9360],
 "Pešiak chodí dopredu a vyhadzuje šikmo.":[6423360, 14400],
 "Kráľ chodí o jedno políčko.":[6437760, 9120],
-"z-auto":[6446880, 6240],
-"z-bad":[6453120, 2880],
-"z-bubon":[6456000, 10320],
-"z-buch":[6466320, 5040],
-"z-budik":[6471360, 9240],
-"z-dazd":[6480600, 12840],
-"z-end":[6493440, 3960],
-"z-gitara":[6497400, 12240],
-"z-good":[6509640, 3480],
-"z-had":[6513120, 8280],
-"z-klavir":[6521400, 11760],
-"z-motorka":[6533160, 10320],
-"z-sirena":[6543480, 12240],
-"z-tick":[6555720, 2400],
-"z-vcela":[6558120, 10320],
-"z-vlak":[6568440, 11760],
-"z-zvon":[6580200, 12240]
+"Vyber si trať!":[6446880, 5760],
+"Veď auto prstom.":[6452640, 6600],
+"Turbo!":[6459240, 4080],
+"z-auto":[6463320, 6240],
+"z-bad":[6469560, 2880],
+"z-bubon":[6472440, 10320],
+"z-buch":[6482760, 5040],
+"z-budik":[6487800, 9240],
+"z-dazd":[6497040, 12840],
+"z-end":[6509880, 3960],
+"z-gitara":[6513840, 12240],
+"z-good":[6526080, 3480],
+"z-had":[6529560, 8280],
+"z-klavir":[6537840, 11760],
+"z-motorka":[6549600, 10320],
+"z-sirena":[6559920, 12240],
+"z-tick":[6572160, 2400],
+"z-vcela":[6574560, 10320],
+"z-vlak":[6584880, 11760],
+"z-zvon":[6596640, 12240]
 };
