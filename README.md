@@ -21,26 +21,30 @@ Najjednoduchšie to ide na počítači.
 
 ## Čo v nej je
 
-**Autíčka (23 hier)**
+**Autíčka (25 hier)**
 
 - Veľké 3D preteky: 5 tratí a 7 vozidiel (vlastné auto, polícia, hasiči, sanitka, formula, monster, traktor)
+- Stavba a dielňa: stavenisko (bager, žeriav, valec), zlož vozidlo, umyváreň
 - Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 61 omaľovánok vrátane veľkých scén, semafor
 - Zvieratká: ako sa volá, nájdi zviera, zvuky
 - Čísla a písanie: obťahovanie čiar, tvarov, písmen a číslic prstom, počítanie áut, praskanie balónov
 - Prvé písmená
-- Hľadanie a skladanie: parkovanie, triedenie do košíkov, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
+- Hľadanie a skladanie: parkovanie, triedenie do košíkov, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej
 
-**Raketa (24 hier)**
+**Raketa (29 hier)**
 
+- 3D vesmírne preteky v štyroch svetoch
+- Akčné hry: had a rozbíjač kociek
+- Dopravné značky: 20 značiek s vysvetlením
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): preteky s príkladmi, palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
 - Čítanie: 24 príbehov v troch dĺžkach s otázkami
-- Šach: proti počítaču na troch úrovniach a učenie pohybu figúrok
+- Šach: proti počítaču na troch úrovniach učenie pohybu figúrok a mat jedným ťahom
 - Uhádni vozidlo podľa kúska obrázka
 - Hľadaj slová: slová ukryté v písmenách
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
-**Zábavné hry pre dvoch (na jednom mobile):** vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, šach, pexeso.
+**Zábavné hry pre dvoch (na jednom mobile):** 3D bowling, vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, šach, pexeso.
 
 **Navyše:** album so 60 nálepkami, garáž na úpravu auta a rakety, denná výzva.
 
@@ -52,8 +56,8 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-14.js`: samotné nahrávky
-- `preteky.js`, `three.min.js`: 3D preteky
+- `hlas-data-15.js`: samotné nahrávky
+- `preteky.js`, `vesmir.js`, `bowling.js`, `three.min.js`: 3D preteky a bowling
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
 - `pismo.css`: písmo
