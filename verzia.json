@@ -1,4 +1,4 @@
 {
-  "verzia": 19,
-  "subory": ["./", "index.html", "hlas.js", "hlas-data-12.js", "three.min.js", "preteky.js", "sach.js", "slova.js", "pismo.css", "manifest.webmanifest", "ikony/ikona-192.png", "ikony/ikona-512.png"]
+  "verzia": 20,
+  "subory": ["./", "index.html", "hlas.js", "hlas-data-13.js", "three.min.js", "preteky.js", "sach.js", "slova.js", "pismo.css", "manifest.webmanifest", "ikony/ikona-192.png", "ikony/ikona-512.png"]
 }

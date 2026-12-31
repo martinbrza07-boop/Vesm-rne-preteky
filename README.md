@@ -30,12 +30,14 @@ Najjednoduchšie to ide na počítači.
 - Prvé písmená
 - Hľadanie a skladanie: parkovanie, triedenie do košíkov, puzzle, tiene, veľké a malé, zoradenie podľa veľkosti, čo sem nepatrí, čo príde ďalej, umývačka
 
-**Raketa (22 hier)**
+**Raketa (24 hier)**
 
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): preteky s príkladmi, palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
 - Čítanie: 24 príbehov v troch dĺžkach s otázkami
 - Šach: proti počítaču na troch úrovniach a učenie pohybu figúrok
+- Značky áut: kvíz
+- Hľadaj slová: slová ukryté v písmenách
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
 **Zábavné hry pre dvoch (na jednom mobile):** vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, šach, pexeso.
@@ -50,7 +52,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-12.js`: samotné nahrávky
+- `hlas-data-13.js`: samotné nahrávky
 - `preteky.js`, `three.min.js`: 3D preteky
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
