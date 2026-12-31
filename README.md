@@ -36,7 +36,7 @@ Najjednoduchšie to ide na počítači.
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
 - Čítanie: 24 príbehov v troch dĺžkach s otázkami
 - Šach: proti počítaču na troch úrovniach a učenie pohybu figúrok
-- Lov značiek: hádanie z vlastných fotiek, ktoré ostávajú iba v zariadení
+- Uhádni vozidlo podľa kúska obrázka
 - Hľadaj slová: slová ukryté v písmenách
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 

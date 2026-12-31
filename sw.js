@@ -1,5 +1,5 @@
 /* Hranie bez internetu. S internetom sa vždy pýta na najnovšiu verziu, bez neho použije uloženú. */
-const SKLAD = 'vesmirne-preteky-19';
+const SKLAD = 'vesmirne-preteky-20';
 const SUBORY = ['./', 'index.html', 'hlas.js', 'hlas-data-14.js', 'three.min.js', 'preteky.js', 'sach.js', 'slova.js', 'pismo.css', 'manifest.webmanifest', 'ikony/ikona-192.png', 'ikony/ikona-512.png'];
 
 self.addEventListener('install', e => {
