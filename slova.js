@@ -162,6 +162,7 @@ window.VETY=[
 ];
 /* Obrázky: Fluent Emoji Flat, Microsoft, licencia MIT */
 window.OBR={
+"camping":"<g fill=\"none\"><path fill=\"#608842\" d=\"M26.99 30H5.01A3.01 3.01 0 0 1 2 26.99v-7.99C2 17.9 2.89 17 4 17h24a2 2 0 0 1 2 1.99v7.99A3.02 3.02 0 0 1 26.99 30\"/><rect width=\"2.99\" height=\"4.14\" x=\"22.00\" y=\"14.84\" fill=\"#8c5543\" rx=\".2\"/><path fill=\"#96c34a\" d=\"M26.46 4.83a3.00 3.00 0 0 0-6.00.133c-.017.12-.048.23-.16.28a3.00 3.00 0 0 0-2.20 4.01q.003.01.01.03a.44.44 0 0 1-.079.43a3.00 3.00 0 0 0 1.92 5.26h7.12a3.00 3.00 0 0 0 1.90-5.30c-.17-.177-.128-.414-.079-.587l.024-.077l.005-.014a.1.1 0 0 0 .014-.055a3.01 3.01 0 0 0-2.20-3.69c-.175-.057-.265-.302-.276-.44\"/><circle cx=\"7.80\" cy=\"7.32\" r=\"1.32\" fill=\"#d3d3d3\"/><path fill=\"#e6e6e6\" d=\"M8.28 6.44c-.329.52-.537.55-.92.40c-.208-.052-.396-.154-.872-.154c-1.11 0-2.07.94-2.07 2.20s.859 2.14 2.55 2.14H11c1.65 0 2.84-1.38 2.84-3.14s-1.62-2.87-3.05-2.87s-2.18.893-2.51 1.41\"/><path fill=\"#f9c23c\" d=\"M4.55 24.44c-.535 1.35.252 1.57.851 1.57h20.39c.73 0 1.04-.594.69-1.48c-.188-.48-3.16-7.90-4.54-11.55H9.57c-.494 0-.611.34-.811.82s-3.67 9.28-4.20 10.64\"/><path fill=\"#433b6b\" d=\"M13.03 23.98a1621 1621 0 0 1-3.18-7.90v9.94h5.17c-1.12 0-1.41-.651-1.98-2.03\"/><path fill=\"#ed9200\" d=\"M9.86 16.08a164 164 0 0 1-.824-2.06c-.073-.2-.172-.474-.063-.68v-.004a4 4 0 0 0-.188.40l-.026.06c-.158.38-2.35 5.94-3.53 8.93l-.673 1.70c-.535 1.35.252 1.57.851 1.57h4.13v-8.88z\"/><path fill=\"#ff6723\" d=\"M9.87 26.02v-9.94c-1.19 3.31-3.41 9.29-3.51 9.53s-.22.37-.273.41z\"/><path fill=\"#ff822d\" d=\"M16.37 16.00c-.826 0-1.09.477-.834 1.18c.09.31.341 1.09.59 1.77c.312.84.76 1.05 1.50 1.05h1.70c.826 0 .943-.58.76-1.05c-.176-.474-.487-1.32-.731-1.96s-.718-.988-1.46-.988z\"/></g>",
 "game-die":"<g fill=\"none\"><path fill=\"#f3eef8\" d=\"M13.88 2.45L4.49 6.50C3.53 6.93 3 8.02 3 9.12v13.04c0 1.51.546 2.81 1.85 3.39l9.28 4.04a4.53 4.53 0 0 0 3.71 0l9.28-5.04c1.31-.582 1.85-.873 1.85-2.38V9.12c0-1.10-.43-2.19-1.39-2.62l-9.49-4.05a5.2 5.2 0 0 0-4.23 0\"/><path fill=\"#b4acbc\" d=\"M4.85 25.55C3.54 24.97 3 23.68 3 22.16h26c0 1.51-.546 1.87-1.85 2.45l-9.28 4.98a4.53 4.53 0 0 1-3.71 0z\"/><path fill=\"#b4acbc\" d=\"M3 9.23a1.5 1.5 0 0 1 2.11-1.36l9.11 4.11A3 3 0 0 1 16 14.72v13.39a1.5 1.5 0 0 1-2.10 1.37l-9.70-4.25A2 2 0 0 1 3 23.40z\"/><path fill=\"#e1d8ec\" d=\"M29 9.25a1.5 1.5 0 0 0-2.11-1.36l-9.11 4.11A3 3 0 0 0 16 14.74v13.39a1.5 1.5 0 0 0 2.10 1.37l9.70-4.25A2 2 0 0 0 29 23.42z\"/><path fill=\"#433b6b\" d=\"M6.68 15.99c.82-.065 1.40-1.01 1.30-2.11c-.103-1.10-.854-1.94-1.67-1.87c-.82.06-1.40 1.01-1.30 2.12c.103 1.1.85 1.93 1.67 1.87m20.30-1.87c.104-1.1-.483-2.05-1.30-2.12c-.82-.065-1.57.77-1.67 1.87s.483 2.05 1.30 2.12c.82.07 1.57-.764 1.67-1.87m-13 9.75c.104 1.1-.483 2.05-1.30 2.12c-.82.06-1.57-.773-1.67-1.87c-.104-1.10.483-2.05 1.30-2.12c.82-.073 1.57.76 1.67 1.87m8.69-6.87c.82.06 1.40 1.01 1.30 2.11c-.103 1.10-.854 1.94-1.67 1.87c-.82-.065-1.40-1.01-1.30-2.11c.103-1.1.85-1.93 1.67-1.87m-1.69 7.11c.104-1.1-.483-2.05-1.30-2.12c-.82-.065-1.57.77-1.67 1.87s.483 2.05 1.30 2.12c.82.07 1.57-.764 1.67-1.87\"/><path fill=\"#f8312f\" d=\"M16 7.5c1.65 0 3-.448 3-1s-1.34-1-3-1s-3 .448-3 1s1.34 1 3 1\"/></g>",
 "ice-hockey":"<g fill=\"none\"><path fill=\"#f3ad61\" d=\"m24.06 19.25l-3.00-1.71a7.52 7.52 0 0 1-4.39 3.18L15.5 25l-.01 4.10a7.5 7.5 0 0 0 6.12-4.39zM7.54 20.96H6.09c-2.26 0-4.09 1.83-4.09 4.09s1.83 4.09 4.09 4.09h.307L8 25z\"/><path fill=\"#f8312f\" d=\"M20.92 17.73q.392-.565.68-1.20L25.21 8.5l3.05 1.40l-4.26 9.48z\"/><path fill=\"#533566\" d=\"M26.79 4.99L25.17 8.58l3.06 1.36l1.60-3.56q.15-.33.15-.69c0-1.81-2.47-2.34-3.21-.69m-3.15 20.54h5.47c.49 0 .88.39.88.88v1.84c0 .48-.39.88-.88.88h-5.47c-.48 0-.88-.39-.88-.88v-1.84c0-.48.39-.88.88-.88\"/><path fill=\"#f4f4f4\" d=\"m12.45 29.14l1.04-4.09l.105-4.09h-3.03L9.5 25.05l-.074 4.09z\"/><path fill=\"#d3d3d3\" d=\"M14.76 20.96h-1.15l-1.15 8.18h2.30q.369 0 .73-.035l1.18-8.39a7.5 7.5 0 0 1-1.91.24m-4.18 0l-1.15 8.18h-3.03l1.15-8.18z\"/></g>",
 "hammer":"<g fill=\"none\"><path fill=\"#7d4533\" d=\"m14.12 9.87l15 15a3 3 0 1 1-4.24 4.24l-15-15z\"/><path fill=\"#b4acbc\" d=\"M12.42 3.23a.5.5 0 0 1 .407-.144l3.19.339a.5.5 0 0 1 .3.85L13.60 7s-.427.52.05 1l1.95 1.95a.5.5 0 0 1 0 .707l-4.95 4.95a.5.5 0 0 1-.707 0l-.29-.29L6.5 14.5l-.97-3.31l-.177-.178a.5.5 0 0 1 0-.707z\"/><path fill=\"#cdc4d6\" d=\"M2.17 12.29a.25.25 0 0 1 0-.353l.643-.644a2 2 0 0 1 2.82 0l3.88 3.89a2 2 0 0 1 0 2.82l-.644.64a.25.25 0 0 1-.353 0z\"/></g>",
@@ -611,6 +612,406 @@ window.PRIBEHY=[
     "Na zmrzlinu",
     "Do kina",
     "Do školy"
+   ]
+  ]
+ ],
+ [
+  "Mačka na strome",
+  "cat-face",
+  "Mačka Líza vyliezla na vysoký strom. Hore sa jej páčilo, ale nevedela zliezť dolu. Smutne mňaukala celé popoludnie. Sused zavolal hasičov. Hasič vyliezol po rebríku a mačku zniesol. Líza mu za to olízala ruku.",
+  [
+   [
+    "Kam vyliezla Líza?",
+    "Na strom",
+    "Na strechu",
+    "Na skriňu"
+   ],
+   [
+    "Kto ju zniesol dolu?",
+    "Hasič",
+    "Sused",
+    "Policajt"
+   ],
+   [
+    "Ako sa Líza poďakovala?",
+    "Olízala mu ruku",
+    "Poškriabala ho",
+    "Utiekla"
+   ]
+  ]
+ ],
+ [
+  "Adam a drak",
+  "dragon",
+  "Adam si nakreslil zeleného draka. V noci sa mu snilo, že drak ožil. Lietali spolu nad mestom aj nad horami. Drak nechrlil oheň, ale farebné bubliny. Ráno sa Adam zobudil a pozrel na obrázok. Drak naňho žmurkol.",
+  [
+   [
+    "Akú farbu mal drak?",
+    "Zelenú",
+    "Červenú",
+    "Čiernu"
+   ],
+   [
+    "Čo chrlil drak?",
+    "Bubliny",
+    "Oheň",
+    "Dym"
+   ],
+   [
+    "Čo urobil drak ráno?",
+    "Žmurkol",
+    "Odletel",
+    "Zaspal"
+   ]
+  ]
+ ],
+ [
+  "Búrka v stane",
+  "camping",
+  "Klára a Miško spali v stane na záhrade. O polnoci začalo hrmieť. Miško sa bál, a tak ho Klára chytila za ruku. Počítali spolu, koľko sekúnd prejde medzi bleskom a hromom. Búrka sa pomaly vzďaľovala. Ráno bola všade mokrá tráva a svietilo slnko.",
+  [
+   [
+    "Kde spali deti?",
+    "V stane",
+    "V aute",
+    "Na chate"
+   ],
+   [
+    "Kto sa bál búrky?",
+    "Miško",
+    "Klára",
+    "Ich pes"
+   ],
+   [
+    "Čo počítali?",
+    "Sekundy",
+    "Hviezdy",
+    "Kvapky"
+   ]
+  ]
+ ],
+ [
+  "Najlepší koláč",
+  "birthday-cake",
+  "Stará mama piekla s Leou jablkový koláč. Lea miesila cesto a mala múku aj na nose. Namiesto cukru dala do misky soľ. Koláč bol slaný a všetci sa zasmiali. Druhý koláč už Lea najprv ochutnala. Ten bol najlepší na svete.",
+  [
+   [
+    "Z čoho bol koláč?",
+    "Z jabĺk",
+    "Z čerešní",
+    "Z čokolády"
+   ],
+   [
+    "Čo dala Lea namiesto cukru?",
+    "Soľ",
+    "Múku",
+    "Mlieko"
+   ],
+   [
+    "Aký bol druhý koláč?",
+    "Najlepší",
+    "Slaný",
+    "Spálený"
+   ]
+  ]
+ ],
+ [
+  "Stratený zub",
+  "tooth",
+  "Filipovi sa kýval predný zub. Kýval ním jazykom ráno aj večer. Zub mu vypadol práve pri obede. Skoro ho zjedol s chlebom. Večer si ho dal pod vankúš. Ráno tam našiel lesklú mincu.",
+  [
+   [
+    "Kedy zub vypadol?",
+    "Pri obede",
+    "V noci",
+    "V škole"
+   ],
+   [
+    "Kam dal Filip zub?",
+    "Pod vankúš",
+    "Do vrecka",
+    "Do pohára"
+   ],
+   [
+    "Čo našiel ráno?",
+    "Mincu",
+    "Autíčko",
+    "Cukrík"
+   ]
+  ]
+ ],
+ [
+  "Futbalový zápas",
+  "soccer-ball",
+  "V nedeľu hrali modrí proti žltým. Po prvom polčase vyhrávali modrí dva nula. Potom prišiel na ihrisko malý Samo. Bol najmenší, ale veľmi rýchly. Strelil tri góly a žltí vyhrali. Celý tím ho nosil na rukách.",
+  [
+   [
+    "Kto vyhrával po prvom polčase?",
+    "Modrí",
+    "Žltí",
+    "Nikto"
+   ],
+   [
+    "Aký bol Samo?",
+    "Malý a rýchly",
+    "Veľký a silný",
+    "Pomalý"
+   ],
+   [
+    "Koľko gólov strelil Samo?",
+    "Tri",
+    "Dva",
+    "Jeden"
+   ]
+  ]
+ ],
+ [
+  "Včela Zuzka",
+  "honeybee",
+  "Včela Zuzka hľadala kvet, ktorý by voňal najviac. Navštívila ružu, tulipán aj slnečnicu. Pri slnečnici stretla unaveného čmeliaka. Rozdelila sa s ním o sladký nektár. Čmeliak jej ukázal cestu na veľkú lúku. Tam voňalo tisíc kvetov naraz.",
+  [
+   [
+    "Čo hľadala Zuzka?",
+    "Voňavý kvet",
+    "Svoj úľ",
+    "Vodu"
+   ],
+   [
+    "Koho stretla?",
+    "Čmeliaka",
+    "Motýľa",
+    "Pavúka"
+   ],
+   [
+    "Kam jej ukázal cestu?",
+    "Na lúku",
+    "Do lesa",
+    "K rieke"
+   ]
+  ]
+ ],
+ [
+  "Tajná skrýša",
+  "key",
+  "Pod schodmi v starom dome boli malé dvierka. Ela ich otvorila hrdzavým kľúčom. Vnútri našla škatuľu plnú starých hračiek. Bol tam drevený vláčik a handrová bábika. Patrili jej dedkovi, keď bol malý. Dedko sa potešil a hneď si sadol na zem hrať sa.",
+  [
+   [
+    "Kde boli dvierka?",
+    "Pod schodmi",
+    "V pivnici",
+    "Na povale"
+   ],
+   [
+    "Čo bolo v škatuli?",
+    "Staré hračky",
+    "Peniaze",
+    "Knihy"
+   ],
+   [
+    "Komu hračky patrili?",
+    "Dedkovi",
+    "Babke",
+    "Susedovi"
+   ]
+  ]
+ ],
+ [
+  "Cesta na Mars",
+  "ringed-planet",
+  "Kapitánka Nina letela raketou na Mars. Cesta trvala veľmi dlho, a tak si čítala knihy. Jedného dňa raketa prestala svietiť. Nina zobrala baterku a našla uvoľnený kábel. Robot Bodka jej podal kliešte. Kábel opravili a svetlá sa rozžiarili. Potom uvideli červenú planétu. Pristáli jemne ako pierko. Na Marse zapichli vlajku s usmiatym slnkom.",
+  [
+   [
+    "Čo sa v rakete pokazilo?",
+    "Svetlo",
+    "Motor",
+    "Okno"
+   ],
+   [
+    "Kto Nine pomohol?",
+    "Robot Bodka",
+    "Brat",
+    "Marťan"
+   ],
+   [
+    "Čo bolo na vlajke?",
+    "Usmiate slnko",
+    "Hviezda",
+    "Raketa"
+   ]
+  ]
+ ],
+ [
+  "Vlk a pastier",
+  "wolf",
+  "Mladý pastier Juro strážil ovce na kopci. Nudil sa, a tak zakričal, že prišiel vlk. Ľudia z dediny pribehli, ale vlka nevideli. Juro sa iba smial. Na druhý deň to urobil znova. Na tretí deň prišiel vlk naozaj. Juro volal o pomoc, ale nikto mu neveril. Vlk rozohnal ovce po celom lese. Odvtedy Juro vždy hovoril pravdu.",
+  [
+   [
+    "Čo strážil Juro?",
+    "Ovce",
+    "Kravy",
+    "Husi"
+   ],
+   [
+    "Prečo mu ľudia neverili?",
+    "Lebo predtým klamal",
+    "Lebo spali",
+    "Lebo ho nepočuli"
+   ],
+   [
+    "Čo sa Juro naučil?",
+    "Hovoriť pravdu",
+    "Rýchlo behať",
+    "Báť sa psov"
+   ]
+  ]
+ ],
+ [
+  "Pirátsky poklad",
+  "pirate-flag",
+  "Pirát Fúzik mal starú mapu. Červený krížik ukazoval na malý ostrov. Fúzik plával tri dni a tri noci. Na ostrove kopal pod najvyššou palmou. Lopata narazila na drevenú truhlicu. Nebolo v nej zlato, ale list. Stálo v ňom, že najväčší poklad je dobrý priateľ. Fúzik sa zamyslel a pozrel na svojho papagája. Potom sa s ním rozdelil o posledný banán.",
+  [
+   [
+    "Kde Fúzik kopal?",
+    "Pod palmou",
+    "V jaskyni",
+    "Na lodi"
+   ],
+   [
+    "Čo bolo v truhlici?",
+    "List",
+    "Zlato",
+    "Mapa"
+   ],
+   [
+    "Kto bol jeho priateľ?",
+    "Papagáj",
+    "Opica",
+    "Pes"
+   ]
+  ]
+ ],
+ [
+  "Nový žiak",
+  "sauropod",
+  "Do druhej triedy prišiel nový chlapec Kuba. Nikoho nepoznal a cez prestávku stál sám pri okne. Tomáš si spomenul, aké to bolo, keď bol nový on. Išiel za Kubom a ponúkol mu polovicu rožka. Zistili, že obaja majú radi dinosaury. Kuba vedel naspamäť mená dvadsiatich dinosaurov. Na druhý deň priniesol do školy kosť z piesku. Celá trieda sa okolo neho zhŕkla. Tomáš bol rád, že sa vtedy ozval prvý.",
+  [
+   [
+    "Kde stál Kuba cez prestávku?",
+    "Pri okne",
+    "Na chodbe",
+    "Pri tabuli"
+   ],
+   [
+    "Čo mu Tomáš ponúkol?",
+    "Polovicu rožka",
+    "Jablko",
+    "Ceruzku"
+   ],
+   [
+    "Čo majú obaja radi?",
+    "Dinosaury",
+    "Futbal",
+    "Autá"
+   ]
+  ]
+ ],
+ [
+  "Zatúlaná veľryba",
+  "whale",
+  "Malá veľryba Vlnka sa zatúlala od mamy. Plávala okolo skál a volala, ale nikto neodpovedal. Stretla starú korytnačku a poprosila ju o radu. Korytnačka jej povedala, aby sa zastavila a počúvala. Vlnka stíchla a zatvorila oči. Z diaľky začula tichú pieseň. Bola to pieseň, ktorú jej mama spievala pred spaním. Plávala za ňou, až kým nenašla mamu. Odvtedy si tú pieseň spievajú spolu.",
+  [
+   [
+    "Koho sa Vlnka opýtala na radu?",
+    "Korytnačky",
+    "Žraloka",
+    "Rybára"
+   ],
+   [
+    "Čo jej korytnačka poradila?",
+    "Počúvať",
+    "Plávať rýchlo",
+    "Čakať do rána"
+   ],
+   [
+    "Podľa čoho našla mamu?",
+    "Podľa piesne",
+    "Podľa svetla",
+    "Podľa mapy"
+   ]
+  ]
+ ],
+ [
+  "Vynálezca Oto",
+  "robot",
+  "Oto rád vynachádzal nové veci. Raz postavil robota, ktorý mal upratovať izbu. Robot však všetko pomiešal. Ponožky dal do chladničky a knihy do vane. Oto celé popoludnie hľadal chybu. Zistil, že robotovi zapojil dva káble naopak. Prehodil ich a robot hneď vedel, čo robiť. Izba sa leskla. Oto si potom z chladničky vybral studené ponožky.",
+  [
+   [
+    "Čo mal robot robiť?",
+    "Upratovať",
+    "Variť",
+    "Čítať"
+   ],
+   [
+    "Kam dal robot ponožky?",
+    "Do chladničky",
+    "Do vane",
+    "Pod posteľ"
+   ],
+   [
+    "V čom bola chyba?",
+    "V kábloch",
+    "V batérii",
+    "V kolese"
+   ]
+  ]
+ ],
+ [
+  "Prvý sneh veveričky",
+  "chipmunk",
+  "Veverička Hrdzka ešte nikdy nevidela sneh. Celú jeseň zbierala oriešky a schovávala ich do zeme. Jedného rána bol les biely a tichý. Hrdzka skočila z konára a zmizla v záveji. Trčal z neho iba huňatý chvost. Keď vyliezla, spomenula si na oriešky. Kde len môžu byť? Pomohol jej zajac, ktorý vedel dobre kopať. Za každé tri nájdené oriešky mu jeden dala.",
+  [
+   [
+    "Čo robila Hrdzka na jeseň?",
+    "Zbierala oriešky",
+    "Spala",
+    "Stavala hniezdo"
+   ],
+   [
+    "Čo trčalo zo snehu?",
+    "Chvost",
+    "Ucho",
+    "Oriešok"
+   ],
+   [
+    "Kto jej pomohol?",
+    "Zajac",
+    "Medveď",
+    "Sova"
+   ]
+  ]
+ ],
+ [
+  "Nočný vlak",
+  "locomotive",
+  "Matej cestoval prvýkrát nočným vlakom. Spal na hornej posteli a kolesá mu hrali uspávanku. V noci sa vlak zrazu zastavil uprostred lesa. Na koľajniciach stála srna s malým srnčaťom. Rušňovodič zhasol svetlá a chvíľu počkal. Srna sa obzrela a pokojne odišla medzi stromy. Matej to všetko videl z okna. Ráno vystúpil pri mori. Najviac však rozprával o srne.",
+  [
+   [
+    "Kde spal Matej?",
+    "Na hornej posteli",
+    "Na sedadle",
+    "Na zemi"
+   ],
+   [
+    "Prečo vlak zastavil?",
+    "Na koľajniciach stála srna",
+    "Pokazil sa",
+    "Bol v cieli"
+   ],
+   [
+    "Kde Matej ráno vystúpil?",
+    "Pri mori",
+    "V horách",
+    "Doma"
    ]
   ]
  ]
