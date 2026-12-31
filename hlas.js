@@ -1,5 +1,5 @@
-/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-13.js */
-window.HLASF="hlas-data-13.js";
+/* Nahrávky: text -> [začiatok, dĺžka] v súbore hlas-data-14.js */
+window.HLASF="hlas-data-14.js";
 window.HLAS={
 "Nájdi červenú farbu":[0, 8520],
 "Natri auto na červeno":[8520, 8040],
@@ -1265,21 +1265,23 @@ window.HLAS={
 "Vyrába autá aj motorky.":[8987160, 8880],
 "Ktorá značka má v znaku okrídlený šíp?":[8996040, 15600],
 "Okrídlený šíp používa Škoda už asi sto rokov.":[9011640, 21600],
-"z-auto":[9033240, 6240],
-"z-bad":[9039480, 2880],
-"z-bubon":[9042360, 10320],
-"z-buch":[9052680, 5040],
-"z-budik":[9057720, 9240],
-"z-dazd":[9066960, 12840],
-"z-end":[9079800, 3960],
-"z-gitara":[9083760, 12240],
-"z-good":[9096000, 3480],
-"z-had":[9099480, 8280],
-"z-klavir":[9107760, 11760],
-"z-motorka":[9119520, 10320],
-"z-sirena":[9129840, 12240],
-"z-tick":[9142080, 2400],
-"z-vcela":[9144480, 10320],
-"z-vlak":[9154800, 11760],
-"z-zvon":[9166560, 12240]
+"Aká je to značka auta?":[9033240, 6600],
+"Čo je na obrázku?":[9039840, 6240],
+"z-auto":[9046080, 6240],
+"z-bad":[9052320, 2880],
+"z-bubon":[9055200, 10320],
+"z-buch":[9065520, 5040],
+"z-budik":[9070560, 9240],
+"z-dazd":[9079800, 12840],
+"z-end":[9092640, 3960],
+"z-gitara":[9096600, 12240],
+"z-good":[9108840, 3480],
+"z-had":[9112320, 8280],
+"z-klavir":[9120600, 11760],
+"z-motorka":[9132360, 10320],
+"z-sirena":[9142680, 12240],
+"z-tick":[9154920, 2400],
+"z-vcela":[9157320, 10320],
+"z-vlak":[9167640, 11760],
+"z-zvon":[9179400, 12240]
 };

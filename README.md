@@ -36,7 +36,7 @@ Najjednoduchšie to ide na počítači.
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
 - Čítanie: 24 príbehov v troch dĺžkach s otázkami
 - Šach: proti počítaču na troch úrovniach a učenie pohybu figúrok
-- Značky áut: kvíz
+- Lov značiek: hádanie z vlastných fotiek, ktoré ostávajú iba v zariadení
 - Hľadaj slová: slová ukryté v písmenách
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
@@ -52,7 +52,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-13.js`: samotné nahrávky
+- `hlas-data-14.js`: samotné nahrávky
 - `preteky.js`, `three.min.js`: 3D preteky
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
