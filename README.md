@@ -24,7 +24,9 @@ Najjednoduchšie to ide na počítači.
 **Autíčka (25 hier)**
 
 - Veľké 3D preteky: 5 tratí a 7 vozidiel (vlastné auto, polícia, hasiči, sanitka, formula, monster, traktor)
-- Stavba a dielňa: stavenisko (bager, žeriav, valec), zlož vozidlo, umyváreň
+- Záchranári (hasiči, polícia, záchranka) a vláčik
+- Stavba a dielňa: stavenisko (bager, žeriav, valec), zlož vozidlo, skladanie z tvarov, umyváreň
+- Ktorý zvuk je iný
 - Farby: farebné balóny, natieranie auta, zbieranie a miešanie farieb, 61 omaľovánok vrátane veľkých scén, semafor
 - Zvieratká: ako sa volá, nájdi zviera, zvuky
 - Čísla a písanie: obťahovanie čiar, tvarov, písmen a číslic prstom, počítanie áut, praskanie balónov
@@ -36,6 +38,7 @@ Najjednoduchšie to ide na počítači.
 - 3D vesmírne preteky v štyroch svetoch
 - Akčné hry: had a rozbíjač kociek
 - Dopravné značky: 20 značiek s vysvetlením
+- Postav si raketu: diely za príklady, potom let
 - Slovné úlohy do 10: 50 úloh s obrázkovou pomôckou
 - Príklady do 10 (dajú sa prepnúť do 20 alebo 100 pri palive): preteky s príkladmi, palivo do rakety, príklady s obrázkami, meteority, koľko chýba, áno alebo nie, dvojice do 10, viac alebo menej, obchod, číselný rad
 - Slová a angličtina: skladanie slov zo slabík a písmen, skladanie viet, angličtina v 10 témach (139 slovíčok a vetičiek)
@@ -57,7 +60,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-17.js`: samotné nahrávky
+- `hlas-data-18.js`: samotné nahrávky
 - `preteky.js`, `vesmir.js`, `bowling.js`, `three.min.js`: 3D preteky a bowling
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
