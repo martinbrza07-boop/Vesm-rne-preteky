@@ -44,7 +44,7 @@ Najjednoduchšie to ide na počítači.
 - Hľadaj slová: slová ukryté v písmenách
 - Hlavolamy: programovanie rakety, bludisko, zapamätaj si, hodiny, vesmírny kvíz, 30 omaľovánok vrátane veľkých scén
 
-**Zábavné hry pre dvoch (na jednom mobile):** 3D bowling, vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, šach, pexeso.
+**Zábavné hry pre dvoch (na jednom mobile):** Človeče nezlob sa, Faraón, Lodičky, Dáma, 3D bowling, vzdušný hokej, hady a rebríky, piškvorky, štyri v rade, preťahovanie, kto skôr, lov hviezd, súboj v úlohách, šach, pexeso.
 
 **Navyše:** album so 60 nálepkami, garáž na úpravu auta a rakety, denná výzva.
 
@@ -56,7 +56,7 @@ Na úvodnej obrazovke dole je časť „Pre rodičov“: mená detí, obtiažnos
 
 - `index.html`: celá hra
 - `hlas.js`: zoznam nahrávok
-- `hlas-data-15.js`: samotné nahrávky
+- `hlas-data-16.js`: samotné nahrávky
 - `preteky.js`, `vesmir.js`, `bowling.js`, `three.min.js`: 3D preteky a bowling
 - `sach.js`: pravidlá šachu a počítačový súper
 - `slova.js`: slovíčka, vety a obrázky
